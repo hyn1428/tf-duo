@@ -1,0 +1,10 @@
+{
+  "version": "1.0.5",
+  "downloadUrl": "https://github.com/hyn1428/tf-duo/releases/download/v1.0.5/TftDuoBoard-Setup-1.0.5.exe",
+  "releasePageUrl": "https://github.com/hyn1428/tf-duo/releases/latest",
+  "notes": [
+    "支援桌面版專屬協定 tftduo://，從桌面版複製的邀請連結會自動喚起桌面版進房",
+    "內建桌面版自動檢查更新，有新版時可一鍵下載並靜默覆蓋安裝重啟"
+  ],
+  "publishedAt": "2026-12-10"
+}
