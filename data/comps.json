@@ -1,15 +1,15 @@
 {
   "source": "OP.GG",
   "set": "19",
-  "patch": "19.1b",
+  "patch": "19.1c",
   "region": "全球",
   "tierFilter": "白金+",
-  "generatedAt": "2026-12-09T04:30:49.656Z",
+  "generatedAt": "2026-12-10T08:42:40.727Z",
   "comps": [
     {
       "id": "c24e8c1a24b4d60060ebe6b568c87c3a",
       "name": "重裝戰士 艾希",
-      "tier": "A",
+      "tier": "S",
       "strategy": "重抽",
       "level": 6,
       "difficulty": "容易",
@@ -103,16 +103,16 @@
           "order": 4,
           "items": [
             {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
+              "id": "DA_SunfireCape",
+              "name": "日炎斗篷"
             },
             {
               "id": "DA_WarmogsArmor",
               "name": "好戰者鎧甲"
             },
             {
-              "id": "DA_SunfireCape",
-              "name": "日炎斗篷"
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
             }
           ]
         },
@@ -142,11 +142,11 @@
         }
       ],
       "stats": {
-        "avgPlace": 4.25,
-        "pickRate": 0.1,
-        "winRate": 8.65,
-        "top4Rate": 56.33,
-        "games": 23147
+        "avgPlace": 4.14,
+        "pickRate": 0.15,
+        "winRate": 9.68,
+        "top4Rate": 58.66,
+        "games": 16409
       }
     },
     {
@@ -308,11 +308,11 @@
         }
       ],
       "stats": {
-        "avgPlace": 4.26,
-        "pickRate": 0.85,
-        "winRate": 15.19,
-        "top4Rate": 53.96,
-        "games": 200928
+        "avgPlace": 4.24,
+        "pickRate": 0.86,
+        "winRate": 15.04,
+        "top4Rate": 54.63,
+        "games": 95974
       }
     },
     {
@@ -465,11 +465,11 @@
         }
       ],
       "stats": {
-        "avgPlace": 4.31,
-        "pickRate": 0.23,
-        "winRate": 9.49,
-        "top4Rate": 54.61,
-        "games": 54252
+        "avgPlace": 4.25,
+        "pickRate": 0.44,
+        "winRate": 9.5,
+        "top4Rate": 55.96,
+        "games": 48765
       }
     },
     {
@@ -581,8 +581,8 @@
               "name": "精進之矛"
             },
             {
-              "id": "DA_RabadonsDeathcap",
-              "name": "死亡之帽"
+              "id": "DA_StrikersFlail",
+              "name": "打手連枷"
             }
           ]
         },
@@ -612,52 +612,44 @@
         }
       ],
       "stats": {
-        "avgPlace": 4.32,
+        "avgPlace": 4.31,
         "pickRate": 0.38,
-        "winRate": 18.27,
-        "top4Rate": 52.2,
-        "games": 88913
+        "winRate": 18.68,
+        "top4Rate": 52.67,
+        "games": 41910
       }
     },
     {
-      "id": "4852cfb894cbd33aa7a0de965c9e15fd",
-      "name": "叛徒 姬亞娜",
+      "id": "b5b937b4790ea707493a42a612d7f09a",
+      "name": "殺戮者 維爾戈",
       "tier": "A",
       "strategy": "重抽",
-      "level": 6,
-      "difficulty": "容易",
+      "level": 7,
+      "difficulty": "普通",
       "traits": [
         {
-          "name": "保鑣",
-          "count": 2
-        },
-        {
-          "name": "心鋼之聲",
+          "name": "情緒搖滾",
           "count": 1
         },
         {
-          "name": "重裝戰士",
+          "name": "心鋼之聲",
           "count": 2
         },
         {
-          "name": "K/DA",
-          "count": 5
-        },
-        {
-          "name": "叛徒",
-          "count": 3
-        },
-        {
-          "name": "True Damage",
-          "count": 3
+          "name": "殺戮者",
+          "count": 6
         }
       ],
       "units": [
         {
-          "id": "DA_Qiyana19",
-          "name": "姬亞娜",
+          "id": "DA_Viego19",
+          "name": "維爾戈",
           "order": 1,
           "items": [
+            {
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            },
             {
               "id": "DA_HandOfJustice",
               "name": "正義手套"
@@ -665,25 +657,40 @@
             {
               "id": "DA_EdgeOfNight",
               "name": "夜色緣界"
-            },
-            {
-              "id": "DA_Deathblade",
-              "name": "死神之刃"
             }
           ]
         },
         {
-          "id": "DA_Gragas19",
-          "name": "古拉格斯",
+          "id": "DA_Briar19",
+          "name": "布蕾爾",
           "order": 2,
+          "items": [
+            {
+              "id": "DA_TitansResolve",
+              "name": "泰坦的決意"
+            },
+            {
+              "id": "DA_SteraksGage",
+              "name": "史特拉克手套"
+            },
+            {
+              "id": "DA_Bloodthirster",
+              "name": "嗜血者"
+            }
+          ]
+        },
+        {
+          "id": "DA_Amumu19",
+          "name": "阿姆姆",
+          "order": 3,
           "items": [
             {
               "id": "DA_GargoyleStoneplate",
               "name": "石像鬼磐核"
             },
             {
-              "id": "DA_Evenshroud",
-              "name": "均等法衣"
+              "id": "DA_Crownguard",
+              "name": "皇冠守衛"
             },
             {
               "id": "DA_SpiritVisage",
@@ -692,36 +699,17 @@
           ]
         },
         {
-          "id": "DA_Evelynn19",
-          "name": "伊芙琳",
-          "order": 3,
-          "items": [
-            {
-              "id": "DA_RabadonsDeathcap",
-              "name": "死亡之帽"
-            },
-            {
-              "id": "DA_HandOfJustice",
-              "name": "正義手套"
-            },
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            }
-          ]
-        },
-        {
-          "id": "DA_Graves19",
-          "name": "葛雷夫",
+          "id": "DA_Yasuo19",
+          "name": "犽宿",
           "order": null,
           "items": [
             {
-              "id": "DA_LastWhisper",
-              "name": "最後耳語"
-            },
-            {
               "id": "DA_HandOfJustice",
               "name": "正義手套"
+            },
+            {
+              "id": "DA_Bloodthirster",
+              "name": "嗜血者"
             },
             {
               "id": "DA_SteraksGage",
@@ -730,30 +718,30 @@
           ]
         },
         {
-          "id": "DA_Ekko19",
-          "name": "艾克",
+          "id": "DA_Yone19",
+          "name": "犽凝",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_KSante19",
-          "name": "卡桑帝",
+          "id": "DA_Camille19",
+          "name": "卡蜜兒",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_Kennen19",
-          "name": "凱能",
+          "id": "DA_Kayn19",
+          "name": "慨影",
           "order": null,
           "items": []
         }
       ],
       "stats": {
-        "avgPlace": 4.37,
-        "pickRate": 0.27,
-        "winRate": 11.97,
-        "top4Rate": 52.81,
-        "games": 63428
+        "avgPlace": 4.33,
+        "pickRate": 0.14,
+        "winRate": 11.74,
+        "top4Rate": 52.67,
+        "games": 15474
       }
     },
     {
@@ -903,61 +891,57 @@
       ],
       "stats": {
         "avgPlace": 4.37,
-        "pickRate": 0.87,
-        "winRate": 8.87,
-        "top4Rate": 54.05,
-        "games": 204805
+        "pickRate": 0.72,
+        "winRate": 9.25,
+        "top4Rate": 53.85,
+        "games": 80541
       }
     },
     {
-      "id": "62c8bfa52126b0ad4735db5494d8a79a",
-      "name": "心鋼之聲 阿璃",
+      "id": "ac2db870f8153ccee2c1a33328eb8a32",
+      "name": "奧術大師 巴德",
       "tier": "A",
-      "strategy": "快速升等",
-      "level": 8,
+      "strategy": "重抽",
+      "level": 7,
       "difficulty": "普通",
       "traits": [
+        {
+          "name": "情緒搖滾",
+          "count": 1
+        },
+        {
+          "name": "奧術大師",
+          "count": 2
+        },
         {
           "name": "保鑣",
           "count": 2
         },
         {
-          "name": "編舞者",
-          "count": 3
-        },
-        {
-          "name": "合成波",
-          "count": 1
+          "name": "主唱",
+          "count": 2
         },
         {
           "name": "心鋼之聲",
-          "count": 3
-        },
-        {
-          "name": "K/DA",
-          "count": 3
-        },
-        {
-          "name": "作曲",
           "count": 1
         },
         {
-          "name": "經紀人",
+          "name": "爵士樂",
           "count": 2
         },
         {
-          "name": "殺戮者",
-          "count": 2
+          "name": "R&B",
+          "count": 1
         },
         {
-          "name": "不世之才",
+          "name": "迅捷先鋒",
           "count": 2
         }
       ],
       "units": [
         {
-          "id": "DA_19_Ahri",
-          "name": "阿璃",
+          "id": "DA_Bard19",
+          "name": "巴德",
           "order": 1,
           "items": [
             {
@@ -969,23 +953,309 @@
               "name": "精進之矛"
             },
             {
-              "id": "DA_RabadonsDeathcap",
-              "name": "死亡之帽"
+              "id": "DA_StrikersFlail",
+              "name": "打手連枷"
             }
           ]
         },
         {
-          "id": "DA_Garen19",
-          "name": "蓋倫",
+          "id": "DA_Amumu19",
+          "name": "阿姆姆",
           "order": 2,
           "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            },
+            {
+              "id": "DA_Crownguard",
+              "name": "皇冠守衛"
+            }
+          ]
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅爾",
+          "order": null,
+          "items": [
+            {
+              "id": "DA_VoidStaff",
+              "name": "虛空之杖"
+            },
+            {
+              "id": "DA_Morellonomicon",
+              "name": "黑魔禁書"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            }
+          ]
+        },
+        {
+          "id": "DA_Swain19",
+          "name": "斯溫",
+          "order": null,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_ThiefsGloves",
+              "name": "竊賊手套"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Galio19",
+          "name": "加里歐",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "卡桑帝",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Jax19",
+          "name": "賈克斯",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 4.38,
+        "pickRate": 0.03,
+        "winRate": 11.63,
+        "top4Rate": 52.44,
+        "games": 3482
+      }
+    },
+    {
+      "id": "4852cfb894cbd33aa7a0de965c9e15fd",
+      "name": "叛徒 姬亞娜",
+      "tier": "A",
+      "strategy": "重抽",
+      "level": 6,
+      "difficulty": "容易",
+      "traits": [
+        {
+          "name": "保鑣",
+          "count": 2
+        },
+        {
+          "name": "心鋼之聲",
+          "count": 1
+        },
+        {
+          "name": "重裝戰士",
+          "count": 2
+        },
+        {
+          "name": "K/DA",
+          "count": 5
+        },
+        {
+          "name": "叛徒",
+          "count": 3
+        },
+        {
+          "name": "True Damage",
+          "count": 3
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Qiyana19",
+          "name": "姬亞娜",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_HandOfJustice",
+              "name": "正義手套"
+            },
+            {
+              "id": "DA_EdgeOfNight",
+              "name": "夜色緣界"
+            },
+            {
+              "id": "DA_Deathblade",
+              "name": "死神之刃"
+            }
+          ]
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉格斯",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_Evenshroud",
+              "name": "均等法衣"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_RabadonsDeathcap",
+              "name": "死亡之帽"
+            },
+            {
+              "id": "DA_JeweledGauntlet",
+              "name": "寶石手套"
+            },
+            {
+              "id": "DA_HandOfJustice",
+              "name": "正義手套"
+            }
+          ]
+        },
+        {
+          "id": "DA_Graves19",
+          "name": "葛雷夫",
+          "order": null,
+          "items": [
+            {
+              "id": "DA_HandOfJustice",
+              "name": "正義手套"
+            },
             {
               "id": "DA_SteraksGage",
               "name": "史特拉克手套"
             },
             {
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
+            }
+          ]
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "卡桑帝",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Kennen19",
+          "name": "凱能",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 4.4,
+        "pickRate": 0.28,
+        "winRate": 11.73,
+        "top4Rate": 52.36,
+        "games": 31105
+      }
+    },
+    {
+      "id": "414a4880cd13089247dd214ccedafd71",
+      "name": "爵士樂 吉茵珂絲",
+      "tier": "B",
+      "strategy": "快速升等",
+      "level": 8,
+      "difficulty": "普通",
+      "traits": [
+        {
+          "name": "奧術大師",
+          "count": 2
+        },
+        {
+          "name": "要不要來首安可曲",
+          "count": 2
+        },
+        {
+          "name": "主唱",
+          "count": 2
+        },
+        {
+          "name": "金曲製造機",
+          "count": 2
+        },
+        {
+          "name": "IllBeats",
+          "count": 2
+        },
+        {
+          "name": "Ionic Spark",
+          "count": 3
+        },
+        {
+          "name": "爵士樂",
+          "count": 3
+        },
+        {
+          "name": "重裝戰士",
+          "count": 2
+        },
+        {
+          "name": "R&B",
+          "count": 1
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Jinx19",
+          "name": "吉茵珂絲",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_GuinsoosRageblade",
+              "name": "鬼索的狂暴之刃"
+            },
+            {
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            },
+            {
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
+            }
+          ]
+        },
+        {
+          "id": "DA_Shyvana19",
+          "name": "希瓦娜",
+          "order": 2,
+          "items": [
+            {
               "id": "DA_GargoyleStoneplate",
               "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
             },
             {
               "id": "DA_WarmogsArmor",
@@ -994,9 +1264,9 @@
           ]
         },
         {
-          "id": "DA_Alune19",
-          "name": "亞盧妮",
-          "order": 3,
+          "id": "DA_Mel19",
+          "name": "梅爾",
+          "order": null,
           "items": [
             {
               "id": "DA_Morellonomicon",
@@ -1013,103 +1283,17 @@
           ]
         },
         {
-          "id": "DA_Leona19",
-          "name": "雷歐娜",
+          "id": "DA_Yuumi19",
+          "name": "悠咪",
           "order": null,
           "items": [
             {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
+              "id": "DA_JeweledGauntlet",
+              "name": "寶石手套"
             },
             {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Yone19",
-          "name": "犽凝",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Malzahar19",
-          "name": "馬爾札哈",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_KSante19",
-          "name": "卡桑帝",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Viego19",
-          "name": "維爾戈",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.39,
-        "pickRate": 0.96,
-        "winRate": 11.98,
-        "top4Rate": 52.59,
-        "games": 226673
-      }
-    },
-    {
-      "id": "125f880c24c414cdad7fdf5c4d917e7f",
-      "name": "保鑣 睿娜妲．格萊斯克",
-      "tier": "A",
-      "strategy": "重抽",
-      "level": 6,
-      "difficulty": "容易",
-      "traits": [
-        {
-          "name": "保鑣",
-          "count": 6
-        },
-        {
-          "name": "編舞者",
-          "count": 2
-        },
-        {
-          "name": "合成波",
-          "count": 1
-        },
-        {
-          "name": "心鋼之聲",
-          "count": 1
-        },
-        {
-          "name": "K/DA",
-          "count": 3
-        },
-        {
-          "name": "古典樂",
-          "count": 2
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_RenataGlasc19",
-          "name": "睿娜妲．格萊斯克",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_ArchangelsStaff",
-              "name": "大天使之杖"
-            },
-            {
-              "id": "DA_HextechGunblade",
-              "name": "海克斯科技槍刃"
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
             },
             {
               "id": "DA_BlueBuff",
@@ -1118,218 +1302,183 @@
           ]
         },
         {
-          "id": "DA_Jax19",
-          "name": "賈克斯",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_TitansResolve",
-              "name": "泰坦的決意"
-            },
-            {
-              "id": "DA_Bloodthirster",
-              "name": "嗜血者"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            }
-          ]
-        },
-        {
-          "id": "DA_Nasus19",
-          "name": "納瑟斯",
-          "order": 3,
-          "items": [
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
-              "id": "DA_SunfireCape",
-              "name": "日炎斗篷"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Garen19",
-          "name": "蓋倫",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_SteraksGage",
-              "name": "史特拉克手套"
-            },
-            {
-              "id": "DA_ThiefsGloves",
-              "name": "竊賊手套"
-            },
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            }
-          ]
-        },
-        {
-          "id": "DA_Leona19",
-          "name": "雷歐娜",
+          "id": "DA_Smeech19",
+          "name": "斯米奇",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_KSante19",
-          "name": "卡桑帝",
+          "id": "DA_Galio19",
+          "name": "加里歐",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_Lillia19",
-          "name": "莉莉亞",
+          "id": "DA_Braum19",
+          "name": "布郎姆",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_Tibbers19",
-          "name": "泰貝爾",
+          "id": "DA_Lucian19",
+          "name": "路西恩",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
           "order": null,
           "items": []
         }
       ],
       "stats": {
-        "avgPlace": 4.4,
-        "pickRate": 0.01,
-        "winRate": 9.01,
-        "top4Rate": 55.19,
-        "games": 3374
+        "avgPlace": 4.43,
+        "pickRate": 0.27,
+        "winRate": 9.22,
+        "top4Rate": 51.81,
+        "games": 30099
       }
     },
     {
-      "id": "b5b937b4790ea707493a42a612d7f09a",
-      "name": "殺戮者 維爾戈",
+      "id": "caa0d016b68741b15d92b77c88430ec7",
+      "name": "殺五社 凱爾",
       "tier": "B",
-      "strategy": "重抽",
-      "level": 7,
+      "strategy": "快速升等",
+      "level": 8,
       "difficulty": "普通",
       "traits": [
         {
-          "name": "情緒搖滾",
-          "count": 1
-        },
-        {
-          "name": "心鋼之聲",
+          "name": "奧術大師",
           "count": 2
         },
         {
-          "name": "殺戮者",
-          "count": 6
+          "name": "搖滾樂",
+          "count": 3
+        },
+        {
+          "name": "重裝戰士",
+          "count": 2
+        },
+        {
+          "name": "殺五社",
+          "count": 7
+        },
+        {
+          "name": "迅捷先鋒",
+          "count": 2
         }
       ],
       "units": [
         {
-          "id": "DA_Viego19",
-          "name": "維爾戈",
+          "id": "DA_Kayle19",
+          "name": "凱爾",
           "order": 1,
           "items": [
             {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
+              "id": "DA_GuinsoosRageblade",
+              "name": "鬼索的狂暴之刃"
             },
             {
-              "id": "DA_HandOfJustice",
-              "name": "正義手套"
+              "id": "DA_JeweledGauntlet",
+              "name": "寶石手套"
             },
             {
-              "id": "DA_EdgeOfNight",
-              "name": "夜色緣界"
+              "id": "DA_VoidStaff",
+              "name": "虛空之杖"
             }
           ]
         },
         {
-          "id": "DA_Briar19",
-          "name": "布蕾爾",
+          "id": "DA_Yorick19",
+          "name": "約瑞科",
           "order": 2,
-          "items": [
-            {
-              "id": "DA_TitansResolve",
-              "name": "泰坦的決意"
-            },
-            {
-              "id": "DA_Bloodthirster",
-              "name": "嗜血者"
-            },
-            {
-              "id": "DA_SteraksGage",
-              "name": "史特拉克手套"
-            }
-          ]
-        },
-        {
-          "id": "DA_Amumu19",
-          "name": "阿姆姆",
-          "order": 3,
           "items": [
             {
               "id": "DA_GargoyleStoneplate",
               "name": "石像鬼磐核"
             },
             {
-              "id": "DA_Crownguard",
-              "name": "皇冠守衛"
-            },
-            {
               "id": "DA_SpiritVisage",
               "name": "振奮盔甲"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
             }
           ]
         },
         {
-          "id": "DA_Yasuo19",
-          "name": "犽宿",
-          "order": null,
+          "id": "DA_Mordekaiser19",
+          "name": "魔鬥凱薩",
+          "order": 3,
           "items": [
+            {
+              "id": "DA_GuinsoosRageblade",
+              "name": "鬼索的狂暴之刃"
+            },
+            {
+              "id": "DA_EdgeOfNight",
+              "name": "夜色緣界"
+            },
             {
               "id": "DA_Bloodthirster",
               "name": "嗜血者"
-            },
+            }
+          ]
+        },
+        {
+          "id": "DA_Locke19",
+          "name": "洛克",
+          "order": null,
+          "items": [
             {
               "id": "DA_HandOfJustice",
               "name": "正義手套"
             },
             {
-              "id": "DA_ThiefsGloves",
-              "name": "竊賊手套"
+              "id": "DA_JeweledGauntlet",
+              "name": "寶石手套"
             }
           ]
         },
         {
-          "id": "DA_Yone19",
-          "name": "犽凝",
+          "id": "DA_Viego19",
+          "name": "維爾戈",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_Camille19",
-          "name": "卡蜜兒",
+          "id": "DA_Swain19",
+          "name": "斯溫",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_Kayn19",
-          "name": "慨影",
+          "id": "DA_Karthus19",
+          "name": "卡爾瑟斯",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Gnar19",
+          "name": "吶兒",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "歐拉夫",
           "order": null,
           "items": []
         }
       ],
       "stats": {
-        "avgPlace": 4.41,
-        "pickRate": 0.14,
-        "winRate": 10.75,
-        "top4Rate": 51.52,
-        "games": 33913
+        "avgPlace": 4.43,
+        "pickRate": 0.2,
+        "winRate": 10.99,
+        "top4Rate": 50.65,
+        "games": 22857
       }
     },
     {
@@ -1380,12 +1529,12 @@
           "order": 1,
           "items": [
             {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
               "id": "DA_JeweledGauntlet",
               "name": "寶石手套"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
             },
             {
               "id": "DA_StrikersFlail",
@@ -1476,11 +1625,425 @@
         }
       ],
       "stats": {
-        "avgPlace": 4.42,
-        "pickRate": 0.2,
-        "winRate": 11.11,
-        "top4Rate": 52.91,
-        "games": 47676
+        "avgPlace": 4.44,
+        "pickRate": 0.27,
+        "winRate": 11.38,
+        "top4Rate": 52.55,
+        "games": 30399
+      }
+    },
+    {
+      "id": "c387c44930c6586cd02366c296a9a43c",
+      "name": "保鑣 賈克斯",
+      "tier": "B",
+      "strategy": "重抽",
+      "level": 6,
+      "difficulty": "容易",
+      "traits": [
+        {
+          "name": "保鑣",
+          "count": 6
+        },
+        {
+          "name": "電子舞曲",
+          "count": 2
+        },
+        {
+          "name": "心鋼之聲",
+          "count": 1
+        },
+        {
+          "name": "K/DA",
+          "count": 3
+        },
+        {
+          "name": "獨立音樂",
+          "count": 1
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Jax19",
+          "name": "賈克斯",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_TitansResolve",
+              "name": "泰坦的決意"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_Bloodthirster",
+              "name": "嗜血者"
+            }
+          ]
+        },
+        {
+          "id": "DA_Seraphine19_Indie",
+          "name": "瑟菈紛",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_Morellonomicon",
+              "name": "黑魔禁書"
+            },
+            {
+              "id": "DA_VoidStaff",
+              "name": "虛空之杖"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            }
+          ]
+        },
+        {
+          "id": "DA_Nasus19",
+          "name": "納瑟斯",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            },
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            }
+          ]
+        },
+        {
+          "id": "DA_Kennen19",
+          "name": "凱能",
+          "order": 4,
+          "items": []
+        },
+        {
+          "id": "DA_Lillia19",
+          "name": "莉莉亞",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "雷歐娜",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "卡桑帝",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Vi19",
+          "name": "菲艾",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 4.44,
+        "pickRate": 0.29,
+        "winRate": 16.53,
+        "top4Rate": 50.2,
+        "games": 32672
+      }
+    },
+    {
+      "id": "1d68772c646265a111546b4f1b5f0b17",
+      "name": "編舞者 阿璃",
+      "tier": "B",
+      "strategy": "快速升等",
+      "level": 8,
+      "difficulty": "普通",
+      "traits": [
+        {
+          "name": "保鑣",
+          "count": 2
+        },
+        {
+          "name": "編舞者",
+          "count": 3
+        },
+        {
+          "name": "合成波",
+          "count": 1
+        },
+        {
+          "name": "心鋼之聲",
+          "count": 3
+        },
+        {
+          "name": "K/DA",
+          "count": 3
+        },
+        {
+          "name": "作曲",
+          "count": 1
+        },
+        {
+          "name": "經紀人",
+          "count": 2
+        },
+        {
+          "name": "殺戮者",
+          "count": 2
+        },
+        {
+          "name": "不世之才",
+          "count": 2
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_19_Ahri",
+          "name": "阿璃",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_JeweledGauntlet",
+              "name": "寶石手套"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_StrikersFlail",
+              "name": "打手連枷"
+            }
+          ]
+        },
+        {
+          "id": "DA_Garen19",
+          "name": "蓋倫",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_SteraksGage",
+              "name": "史特拉克手套"
+            },
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Alune19",
+          "name": "亞盧妮",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_Morellonomicon",
+              "name": "黑魔禁書"
+            },
+            {
+              "id": "DA_VoidStaff",
+              "name": "虛空之杖"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            }
+          ]
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "雷歐娜",
+          "order": null,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Yone19",
+          "name": "犽凝",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Malzahar19",
+          "name": "馬爾札哈",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Viego19",
+          "name": "維爾戈",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "卡桑帝",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 4.45,
+        "pickRate": 0.68,
+        "winRate": 11.23,
+        "top4Rate": 51.39,
+        "games": 75785
+      }
+    },
+    {
+      "id": "919aa1704ff1b1a4e5f057039815c0b0",
+      "name": "重裝戰士 達瑞文",
+      "tier": "B",
+      "strategy": "重抽",
+      "level": 7,
+      "difficulty": "普通",
+      "traits": [
+        {
+          "name": "IllBeats",
+          "count": 2
+        },
+        {
+          "name": "重裝戰士",
+          "count": 4
+        },
+        {
+          "name": "K/DA",
+          "count": 5
+        },
+        {
+          "name": "殺五社",
+          "count": 3
+        },
+        {
+          "name": "炫技射手",
+          "count": 3
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Draven19",
+          "name": "達瑞文",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_StrikersFlail",
+              "name": "打手連枷"
+            }
+          ]
+        },
+        {
+          "id": "DA_Kaisa19",
+          "name": "凱莎",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_GuinsoosRageblade",
+              "name": "鬼索的狂暴之刃"
+            },
+            {
+              "id": "DA_KrakensFury",
+              "name": "海妖之怒"
+            },
+            {
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
+            }
+          ]
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布郎姆",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            },
+            {
+              "id": "DA_Crownguard",
+              "name": "皇冠守衛"
+            }
+          ]
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "約瑞科",
+          "order": null,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉格斯",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Gnar19",
+          "name": "吶兒",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "歐拉夫",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 4.46,
+        "pickRate": 0.03,
+        "winRate": 13.05,
+        "top4Rate": 49.91,
+        "games": 3731
       }
     },
     {
@@ -1609,725 +2172,17 @@
         }
       ],
       "stats": {
-        "avgPlace": 4.42,
-        "pickRate": 0.14,
-        "winRate": 12.94,
-        "top4Rate": 50.8,
-        "games": 32703
+        "avgPlace": 4.46,
+        "pickRate": 0.12,
+        "winRate": 11.9,
+        "top4Rate": 49.99,
+        "games": 13108
       }
     },
     {
-      "id": "ac2db870f8153ccee2c1a33328eb8a32",
-      "name": "奧術大師 巴德",
-      "tier": "B",
-      "strategy": "重抽",
-      "level": 7,
-      "difficulty": "普通",
-      "traits": [
-        {
-          "name": "情緒搖滾",
-          "count": 1
-        },
-        {
-          "name": "奧術大師",
-          "count": 2
-        },
-        {
-          "name": "保鑣",
-          "count": 2
-        },
-        {
-          "name": "主唱",
-          "count": 2
-        },
-        {
-          "name": "心鋼之聲",
-          "count": 1
-        },
-        {
-          "name": "爵士樂",
-          "count": 2
-        },
-        {
-          "name": "R&B",
-          "count": 1
-        },
-        {
-          "name": "迅捷先鋒",
-          "count": 2
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Bard19",
-          "name": "巴德",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_NashorsTooth",
-              "name": "納什之牙"
-            }
-          ]
-        },
-        {
-          "id": "DA_Amumu19",
-          "name": "阿姆姆",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            },
-            {
-              "id": "DA_Crownguard",
-              "name": "皇冠守衛"
-            }
-          ]
-        },
-        {
-          "id": "DA_Mel19",
-          "name": "梅爾",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_VoidStaff",
-              "name": "虛空之杖"
-            },
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            }
-          ]
-        },
-        {
-          "id": "DA_Swain19",
-          "name": "斯溫",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_ThiefsGloves",
-              "name": "竊賊手套"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Galio19",
-          "name": "加里歐",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_KSante19",
-          "name": "卡桑帝",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Jax19",
-          "name": "賈克斯",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.42,
-        "pickRate": 0.04,
-        "winRate": 11.13,
-        "top4Rate": 51.44,
-        "games": 8618
-      }
-    },
-    {
-      "id": "fd3b0b62ce66a8d2a314959cee941785",
-      "name": "K/DA 妮可",
-      "tier": "B",
-      "strategy": "重抽",
-      "level": 5,
-      "difficulty": "容易",
-      "traits": [
-        {
-          "name": "保鑣",
-          "count": 2
-        },
-        {
-          "name": "重裝戰士",
-          "count": 2
-        },
-        {
-          "name": "K/DA",
-          "count": 15
-        },
-        {
-          "name": "不世之才",
-          "count": 2
-        },
-        {
-          "name": "獨立音樂",
-          "count": 1
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Neeko19",
-          "name": "妮可",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_StrikersFlail",
-              "name": "打手連枷"
-            }
-          ]
-        },
-        {
-          "id": "DA_Gragas19",
-          "name": "古拉格斯",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Seraphine19_Indie",
-          "name": "瑟菈紛",
-          "order": 3,
-          "items": [
-            {
-              "id": "DA_VoidStaff",
-              "name": "虛空之杖"
-            },
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
-            },
-            {
-              "id": "DA_KDA19_Emblem",
-              "name": "K/DA徽章"
-            }
-          ]
-        },
-        {
-          "id": "DA_Evelynn19",
-          "name": "伊芙琳",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_HandOfJustice",
-              "name": "正義手套"
-            }
-          ]
-        },
-        {
-          "id": "DA_Lillia19",
-          "name": "莉莉亞",
-          "order": 4,
-          "items": []
-        },
-        {
-          "id": "DA_AkaliKDA19",
-          "name": "阿卡莉",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Leona19",
-          "name": "雷歐娜",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Ekko19",
-          "name": "艾克",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.42,
-        "pickRate": 0.39,
-        "winRate": 18.16,
-        "top4Rate": 51.07,
-        "games": 91754
-      }
-    },
-    {
-      "id": "414a4880cd13089247dd214ccedafd71",
-      "name": "爵士樂 吉茵珂絲",
-      "tier": "B",
-      "strategy": "快速升等",
-      "level": 8,
-      "difficulty": "普通",
-      "traits": [
-        {
-          "name": "奧術大師",
-          "count": 2
-        },
-        {
-          "name": "要不要來首安可曲",
-          "count": 2
-        },
-        {
-          "name": "主唱",
-          "count": 2
-        },
-        {
-          "name": "金曲製造機",
-          "count": 2
-        },
-        {
-          "name": "IllBeats",
-          "count": 2
-        },
-        {
-          "name": "Ionic Spark",
-          "count": 3
-        },
-        {
-          "name": "爵士樂",
-          "count": 3
-        },
-        {
-          "name": "重裝戰士",
-          "count": 2
-        },
-        {
-          "name": "R&B",
-          "count": 1
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Jinx19",
-          "name": "吉茵珂絲",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_GuinsoosRageblade",
-              "name": "鬼索的狂暴之刃"
-            },
-            {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
-            },
-            {
-              "id": "DA_LastWhisper",
-              "name": "最後耳語"
-            }
-          ]
-        },
-        {
-          "id": "DA_Shyvana19",
-          "name": "希瓦娜",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Mel19",
-          "name": "梅爾",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
-            },
-            {
-              "id": "DA_VoidStaff",
-              "name": "虛空之杖"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            }
-          ]
-        },
-        {
-          "id": "DA_Yuumi19",
-          "name": "悠咪",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            },
-            {
-              "id": "DA_BlueBuff",
-              "name": "藍Buff"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            }
-          ]
-        },
-        {
-          "id": "DA_Smeech19",
-          "name": "斯米奇",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Galio19",
-          "name": "加里歐",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Braum19",
-          "name": "布郎姆",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Lucian19",
-          "name": "路西恩",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Annie19",
-          "name": "安妮",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.45,
-        "pickRate": 0.38,
-        "winRate": 9.33,
-        "top4Rate": 51.44,
-        "games": 90687
-      }
-    },
-    {
-      "id": "79c7f6bf896d7a67f8145d05531396da",
-      "name": "IllBeats 達瑞文",
-      "tier": "B",
-      "strategy": "重抽",
-      "level": 7,
-      "difficulty": "普通",
-      "traits": [
-        {
-          "name": "搖滾樂",
-          "count": 3
-        },
-        {
-          "name": "主唱",
-          "count": 2
-        },
-        {
-          "name": "IllBeats",
-          "count": 4
-        },
-        {
-          "name": "重裝戰士",
-          "count": 2
-        },
-        {
-          "name": "K/DA",
-          "count": 3
-        },
-        {
-          "name": "炫技射手",
-          "count": 3
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Draven19",
-          "name": "達瑞文",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_BlueBuff",
-              "name": "藍Buff"
-            }
-          ]
-        },
-        {
-          "id": "DA_Kaisa19",
-          "name": "凱莎",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_GuinsoosRageblade",
-              "name": "鬼索的狂暴之刃"
-            },
-            {
-              "id": "DA_LastWhisper",
-              "name": "最後耳語"
-            },
-            {
-              "id": "DA_IllBeats19_Emblem",
-              "name": "ILLBEATS徽章"
-            }
-          ]
-        },
-        {
-          "id": "DA_Braum19",
-          "name": "布郎姆",
-          "order": 3,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Swain19",
-          "name": "斯溫",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            },
-            {
-              "id": "DA_SunfireCape",
-              "name": "日炎斗篷"
-            }
-          ]
-        },
-        {
-          "id": "DA_Vayne19",
-          "name": "汎",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Illaoi19",
-          "name": "伊羅旖",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Olaf19",
-          "name": "歐拉夫",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.48,
-        "pickRate": 0.06,
-        "winRate": 15.09,
-        "top4Rate": 50.03,
-        "games": 13129
-      }
-    },
-    {
-      "id": "c387c44930c6586cd02366c296a9a43c",
-      "name": "保鑣 賈克斯",
-      "tier": "B",
-      "strategy": "重抽",
-      "level": 6,
-      "difficulty": "容易",
-      "traits": [
-        {
-          "name": "保鑣",
-          "count": 6
-        },
-        {
-          "name": "電子舞曲",
-          "count": 2
-        },
-        {
-          "name": "心鋼之聲",
-          "count": 1
-        },
-        {
-          "name": "K/DA",
-          "count": 3
-        },
-        {
-          "name": "獨立音樂",
-          "count": 1
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Jax19",
-          "name": "賈克斯",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_TitansResolve",
-              "name": "泰坦的決意"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_Bloodthirster",
-              "name": "嗜血者"
-            }
-          ]
-        },
-        {
-          "id": "DA_Seraphine19_Indie",
-          "name": "瑟菈紛",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
-            },
-            {
-              "id": "DA_VoidStaff",
-              "name": "虛空之杖"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            }
-          ]
-        },
-        {
-          "id": "DA_Nasus19",
-          "name": "納瑟斯",
-          "order": 3,
-          "items": [
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            },
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            }
-          ]
-        },
-        {
-          "id": "DA_Kennen19",
-          "name": "凱能",
-          "order": 4,
-          "items": []
-        },
-        {
-          "id": "DA_Lillia19",
-          "name": "莉莉亞",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Leona19",
-          "name": "雷歐娜",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_KSante19",
-          "name": "卡桑帝",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Vi19",
-          "name": "菲艾",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.53,
-        "pickRate": 0.19,
-        "winRate": 14.95,
-        "top4Rate": 48.72,
-        "games": 44258
-      }
-    },
-    {
-      "id": "35a99b9926059fdfb62bd38f4a1b0bfb",
+      "id": "b04f58e5cc4cf2ab45a96619e8348427",
       "name": "Ionic Spark 吉茵珂絲",
-      "tier": "C",
+      "tier": "B",
       "strategy": "快速升等",
       "level": 8,
       "difficulty": "普通",
@@ -2416,27 +2271,14 @@
           ]
         },
         {
-          "id": "DA_Aurora19",
-          "name": "歐羅拉",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
-            },
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            }
-          ]
-        },
-        {
           "id": "DA_MissFortune19",
           "name": "好運姐",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "雷歐娜",
           "order": null,
           "items": []
         },
@@ -2453,162 +2295,30 @@
           "items": []
         },
         {
+          "id": "DA_Aurora19",
+          "name": "歐羅拉",
+          "order": null,
+          "items": []
+        },
+        {
           "id": "DA_Elise19",
           "name": "伊莉絲",
           "order": null,
           "items": []
-        },
-        {
-          "id": "DA_Leona19",
-          "name": "雷歐娜",
-          "order": null,
-          "items": []
         }
       ],
       "stats": {
-        "avgPlace": 4.61,
-        "pickRate": 0.18,
-        "winRate": 11.26,
-        "top4Rate": 46.58,
-        "games": 42271
-      }
-    },
-    {
-      "id": "caa0d016b68741b15d92b77c88430ec7",
-      "name": "殺五社 凱爾",
-      "tier": "C",
-      "strategy": "快速升等",
-      "level": 8,
-      "difficulty": "普通",
-      "traits": [
-        {
-          "name": "奧術大師",
-          "count": 2
-        },
-        {
-          "name": "搖滾樂",
-          "count": 3
-        },
-        {
-          "name": "重裝戰士",
-          "count": 2
-        },
-        {
-          "name": "殺五社",
-          "count": 7
-        },
-        {
-          "name": "迅捷先鋒",
-          "count": 2
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Kayle19",
-          "name": "凱爾",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_GuinsoosRageblade",
-              "name": "鬼索的狂暴之刃"
-            },
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            },
-            {
-              "id": "DA_VoidStaff",
-              "name": "虛空之杖"
-            }
-          ]
-        },
-        {
-          "id": "DA_Yorick19",
-          "name": "約瑞科",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Mordekaiser19",
-          "name": "魔鬥凱薩",
-          "order": 3,
-          "items": [
-            {
-              "id": "DA_GuinsoosRageblade",
-              "name": "鬼索的狂暴之刃"
-            },
-            {
-              "id": "DA_EdgeOfNight",
-              "name": "夜色緣界"
-            },
-            {
-              "id": "DA_Bloodthirster",
-              "name": "嗜血者"
-            }
-          ]
-        },
-        {
-          "id": "DA_Locke19",
-          "name": "洛克",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Viego19",
-          "name": "維爾戈",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Swain19",
-          "name": "斯溫",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Karthus19",
-          "name": "卡爾瑟斯",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Gnar19",
-          "name": "吶兒",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Olaf19",
-          "name": "歐拉夫",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.66,
-        "pickRate": 0.13,
-        "winRate": 7.71,
-        "top4Rate": 46.66,
-        "games": 30048
+        "avgPlace": 4.52,
+        "pickRate": 0.24,
+        "winRate": 12.57,
+        "top4Rate": 47.86,
+        "games": 26357
       }
     },
     {
       "id": "f690629e48181a7e1026789af3fa2755",
       "name": "海灘流行樂 葛雷夫/塔莉雅",
-      "tier": "C",
+      "tier": "B",
       "strategy": "快速升等",
       "level": 8,
       "difficulty": "普通",
@@ -2653,8 +2363,8 @@
               "name": "正義手套"
             },
             {
-              "id": "DA_LastWhisper",
-              "name": "最後耳語"
+              "id": "DA_EdgeOfNight",
+              "name": "夜色緣界"
             }
           ]
         },
@@ -2691,8 +2401,8 @@
               "name": "好戰者鎧甲"
             },
             {
-              "id": "DA_Crownguard",
-              "name": "皇冠守衛"
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
             }
           ]
         },
@@ -2747,11 +2457,721 @@
         }
       ],
       "stats": {
+        "avgPlace": 4.55,
+        "pickRate": 0.15,
+        "winRate": 9.52,
+        "top4Rate": 49.81,
+        "games": 16351
+      }
+    },
+    {
+      "id": "59d6d75bbfd40dfccc7d90f334cc2293",
+      "name": "K/DA 瑟菈紛",
+      "tier": "C",
+      "strategy": "重抽",
+      "level": 5,
+      "difficulty": "容易",
+      "traits": [
+        {
+          "name": "保鑣",
+          "count": 2
+        },
+        {
+          "name": "重裝戰士",
+          "count": 2
+        },
+        {
+          "name": "K/DA",
+          "count": 15
+        },
+        {
+          "name": "不世之才",
+          "count": 2
+        },
+        {
+          "name": "獨立音樂",
+          "count": 1
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Seraphine19_Indie",
+          "name": "瑟菈紛",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_VoidStaff",
+              "name": "虛空之杖"
+            },
+            {
+              "id": "DA_Morellonomicon",
+              "name": "黑魔禁書"
+            },
+            {
+              "id": "DA_KDA19_Emblem",
+              "name": "K/DA徽章"
+            }
+          ]
+        },
+        {
+          "id": "DA_Neeko19",
+          "name": "妮可",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_JeweledGauntlet",
+              "name": "寶石手套"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_StrikersFlail",
+              "name": "打手連枷"
+            }
+          ]
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉格斯",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "order": null,
+          "items": [
+            {
+              "id": "DA_JeweledGauntlet",
+              "name": "寶石手套"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_HandOfJustice",
+              "name": "正義手套"
+            }
+          ]
+        },
+        {
+          "id": "DA_Lillia19",
+          "name": "莉莉亞",
+          "order": 4,
+          "items": []
+        },
+        {
+          "id": "DA_AkaliKDA19",
+          "name": "阿卡莉",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "雷歐娜",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Ekko19",
+          "name": "艾克",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 4.62,
+        "pickRate": 0.33,
+        "winRate": 16.27,
+        "top4Rate": 47.51,
+        "games": 36777
+      }
+    },
+    {
+      "id": "027d1e525e5459666bbec1fcb7659ee8",
+      "name": "古風 剎雅",
+      "tier": "C",
+      "strategy": "快速升等",
+      "level": 8,
+      "difficulty": "困難",
+      "traits": [
+        {
+          "name": "保鑣",
+          "count": 2
+        },
+        {
+          "name": "音樂界巨頭",
+          "count": 1
+        },
+        {
+          "name": "心鋼之聲",
+          "count": 2
+        },
+        {
+          "name": "古風",
+          "count": 4
+        },
+        {
+          "name": "金曲製造機",
+          "count": 2
+        },
+        {
+          "name": "風之女神",
+          "count": 1
+        },
+        {
+          "name": "經紀人",
+          "count": 3
+        },
+        {
+          "name": "8位元",
+          "count": 1
+        },
+        {
+          "name": "不世之才",
+          "count": 2
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Xayah19",
+          "name": "剎雅",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
+            }
+          ]
+        },
+        {
+          "id": "DA_Wukong19",
+          "name": "悟空",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Janna19",
+          "name": "珍娜",
+          "order": null,
+          "items": [
+            {
+              "id": "DA_Morellonomicon",
+              "name": "黑魔禁書"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_BlueBuff",
+              "name": "藍Buff"
+            }
+          ]
+        },
+        {
+          "id": "DA_LeeSin19",
+          "name": "李星",
+          "order": null,
+          "items": [
+            {
+              "id": "DA_Bloodthirster",
+              "name": "嗜血者"
+            },
+            {
+              "id": "DA_SteraksGage",
+              "name": "史特拉克手套"
+            },
+            {
+              "id": "DA_EdgeOfNight",
+              "name": "夜色緣界"
+            }
+          ]
+        },
+        {
+          "id": "DA_DrMundo19",
+          "name": "蒙多醫生",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_MissFortune19",
+          "name": "好運姐",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "雷歐娜",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Alune19",
+          "name": "亞盧妮",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "卡桑帝",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 4.67,
+        "pickRate": 0.2,
+        "winRate": 14.94,
+        "top4Rate": 44.95,
+        "games": 22406
+      }
+    },
+    {
+      "id": "96e10abbc223612c79aa7a33cd83ad66",
+      "name": "IllBeats 達瑞文",
+      "tier": "C",
+      "strategy": "重抽",
+      "level": 7,
+      "difficulty": "普通",
+      "traits": [
+        {
+          "name": "搖滾樂",
+          "count": 3
+        },
+        {
+          "name": "主唱",
+          "count": 2
+        },
+        {
+          "name": "IllBeats",
+          "count": 3
+        },
+        {
+          "name": "重裝戰士",
+          "count": 2
+        },
+        {
+          "name": "K/DA",
+          "count": 3
+        },
+        {
+          "name": "炫技射手",
+          "count": 3
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Draven19",
+          "name": "達瑞文",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_BlueBuff",
+              "name": "藍Buff"
+            }
+          ]
+        },
+        {
+          "id": "DA_Kaisa19",
+          "name": "凱莎",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_GuinsoosRageblade",
+              "name": "鬼索的狂暴之刃"
+            },
+            {
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
+            },
+            {
+              "id": "DA_KrakensFury",
+              "name": "海妖之怒"
+            }
+          ]
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布郎姆",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Vayne19",
+          "name": "汎",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Illaoi19",
+          "name": "伊羅旖",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Swain19",
+          "name": "斯溫",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "歐拉夫",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
         "avgPlace": 4.69,
-        "pickRate": 0.17,
-        "winRate": 7.79,
-        "top4Rate": 47.19,
-        "games": 40448
+        "pickRate": 0.1,
+        "winRate": 13.77,
+        "top4Rate": 46.31,
+        "games": 11373
+      }
+    },
+    {
+      "id": "f90eca24a7a8ae53fda71cdecba619b7",
+      "name": "炫技射手 達瑞文",
+      "tier": "C",
+      "strategy": "重抽",
+      "level": 7,
+      "difficulty": "普通",
+      "traits": [
+        {
+          "name": "心鋼之聲",
+          "count": 1
+        },
+        {
+          "name": "IllBeats",
+          "count": 2
+        },
+        {
+          "name": "重裝戰士",
+          "count": 2
+        },
+        {
+          "name": "殺戮者",
+          "count": 2
+        },
+        {
+          "name": "殺五社",
+          "count": 3
+        },
+        {
+          "name": "炫技射手",
+          "count": 3
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Draven19",
+          "name": "達瑞文",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            },
+            {
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
+            },
+            {
+              "id": "DA_BlueBuff",
+              "name": "藍Buff"
+            }
+          ]
+        },
+        {
+          "id": "DA_Viego19",
+          "name": "維爾戈",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            },
+            {
+              "id": "DA_EdgeOfNight",
+              "name": "夜色緣界"
+            },
+            {
+              "id": "DA_SteraksGage",
+              "name": "史特拉克手套"
+            }
+          ]
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布郎姆",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_Crownguard",
+              "name": "皇冠守衛"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Kaisa19",
+          "name": "凱莎",
+          "order": null,
+          "items": [
+            {
+              "id": "DA_GuinsoosRageblade",
+              "name": "鬼索的狂暴之刃"
+            },
+            {
+              "id": "DA_RedBuff",
+              "name": "紅Buff"
+            },
+            {
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
+            }
+          ]
+        },
+        {
+          "id": "DA_Yone19",
+          "name": "犽凝",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "約瑞科",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Gnar19",
+          "name": "吶兒",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 4.72,
+        "pickRate": 0.03,
+        "winRate": 11.52,
+        "top4Rate": 45.39,
+        "games": 2855
+      }
+    },
+    {
+      "id": "1b664ce3b420653083dfb1f172bb0ccf",
+      "name": "重裝戰士 悠咪",
+      "tier": "C",
+      "strategy": "快速升等",
+      "level": 8,
+      "difficulty": "普通",
+      "traits": [
+        {
+          "name": "奧術大師",
+          "count": 2
+        },
+        {
+          "name": "要不要來首安可曲",
+          "count": 2
+        },
+        {
+          "name": "IllBeats",
+          "count": 2
+        },
+        {
+          "name": "重裝戰士",
+          "count": 6
+        },
+        {
+          "name": "海灘流行樂",
+          "count": 3
+        },
+        {
+          "name": "R&B",
+          "count": 1
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Yuumi19",
+          "name": "悠咪",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_ArchangelsStaff",
+              "name": "大天使之杖"
+            },
+            {
+              "id": "DA_JeweledGauntlet",
+              "name": "寶石手套"
+            },
+            {
+              "id": "DA_HextechGunblade",
+              "name": "海克斯科技槍刃"
+            }
+          ]
+        },
+        {
+          "id": "DA_Zac19",
+          "name": "札克",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Taliyah19",
+          "name": "塔莉雅",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_VoidStaff",
+              "name": "虛空之杖"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_Morellonomicon",
+              "name": "黑魔禁書"
+            }
+          ]
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "約瑞科",
+          "order": null,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            },
+            {
+              "id": "DA_ThiefsGloves",
+              "name": "竊賊手套"
+            }
+          ]
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布郎姆",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Taric19",
+          "name": "塔里克",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Vi19",
+          "name": "菲艾",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Mel19",
+          "name": "梅爾",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 4.73,
+        "pickRate": 0.01,
+        "winRate": 9.46,
+        "top4Rate": 46.08,
+        "games": 1532
       }
     },
     {
@@ -2892,15 +3312,287 @@
       "stats": {
         "avgPlace": 4.73,
         "pickRate": 0.03,
-        "winRate": 7.32,
-        "top4Rate": 47.28,
-        "games": 6512
+        "winRate": 7.89,
+        "top4Rate": 46.4,
+        "games": 2942
+      }
+    },
+    {
+      "id": "12b145c77e5276779899a34ff9e5a46a",
+      "name": "K/DA 達瑞文/凱莎",
+      "tier": "C",
+      "strategy": "重抽",
+      "level": 7,
+      "difficulty": "普通",
+      "traits": [
+        {
+          "name": "保鑣",
+          "count": 2
+        },
+        {
+          "name": "IllBeats",
+          "count": 2
+        },
+        {
+          "name": "重裝戰士",
+          "count": 2
+        },
+        {
+          "name": "K/DA",
+          "count": 7
+        },
+        {
+          "name": "炫技射手",
+          "count": 3
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Draven19",
+          "name": "達瑞文",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_BlueBuff",
+              "name": "藍Buff"
+            }
+          ]
+        },
+        {
+          "id": "DA_Kaisa19",
+          "name": "凱莎",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_GuinsoosRageblade",
+              "name": "鬼索的狂暴之刃"
+            },
+            {
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
+            },
+            {
+              "id": "DA_KrakensFury",
+              "name": "海妖之怒"
+            }
+          ]
+        },
+        {
+          "id": "DA_Braum19",
+          "name": "布郎姆",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_Crownguard",
+              "name": "皇冠守衛"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Leona19",
+          "name": "雷歐娜",
+          "order": null,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉格斯",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Samira19",
+          "name": "煞蜜拉",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Lillia19",
+          "name": "莉莉亞",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 4.75,
+        "pickRate": 0.02,
+        "winRate": 10.87,
+        "top4Rate": 44.96,
+        "games": 2696
+      }
+    },
+    {
+      "id": "c9133f18dcdbc568bfbe56a3b54f23ea",
+      "name": "重裝戰士 卡爾瑟斯",
+      "tier": "D",
+      "strategy": "重抽",
+      "level": 6,
+      "difficulty": "容易",
+      "traits": [
+        {
+          "name": "奧術大師",
+          "count": 2
+        },
+        {
+          "name": "重裝戰士",
+          "count": 6
+        },
+        {
+          "name": "K/DA",
+          "count": 3
+        },
+        {
+          "name": "殺五社",
+          "count": 3
+        },
+        {
+          "name": "獨立音樂",
+          "count": 1
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Karthus19",
+          "name": "卡爾瑟斯",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_JeweledGauntlet",
+              "name": "寶石手套"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_RabadonsDeathcap",
+              "name": "死亡之帽"
+            }
+          ]
+        },
+        {
+          "id": "DA_Seraphine19_Indie",
+          "name": "瑟菈紛",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_VoidStaff",
+              "name": "虛空之杖"
+            },
+            {
+              "id": "DA_Morellonomicon",
+              "name": "黑魔禁書"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            }
+          ]
+        },
+        {
+          "id": "DA_Annie19",
+          "name": "安妮",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            },
+            {
+              "id": "DA_Crownguard",
+              "name": "皇冠守衛"
+            }
+          ]
+        },
+        {
+          "id": "DA_Gragas19",
+          "name": "古拉格斯",
+          "order": 4,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Taric19",
+          "name": "塔里克",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Yorick19",
+          "name": "約瑞科",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Zac19",
+          "name": "札克",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "歐拉夫",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 4.81,
+        "pickRate": 0.03,
+        "winRate": 7.25,
+        "top4Rate": 44.48,
+        "games": 2882
       }
     },
     {
       "id": "f188d3980e8d85e6295d2a02ddd524d3",
       "name": "不世之才 馬爾札哈",
-      "tier": "C",
+      "tier": "D",
       "strategy": "重抽",
       "level": 7,
       "difficulty": "普通",
@@ -3035,150 +3727,17 @@
         }
       ],
       "stats": {
-        "avgPlace": 4.73,
+        "avgPlace": 4.82,
         "pickRate": 0.02,
-        "winRate": 11.35,
-        "top4Rate": 44.9,
-        "games": 3726
-      }
-    },
-    {
-      "id": "79f49847da7ec9e9abcc8b3ed65243b7",
-      "name": "炫技射手 達瑞文",
-      "tier": "C",
-      "strategy": "重抽",
-      "level": 7,
-      "difficulty": "普通",
-      "traits": [
-        {
-          "name": "IllBeats",
-          "count": 2
-        },
-        {
-          "name": "重裝戰士",
-          "count": 4
-        },
-        {
-          "name": "K/DA",
-          "count": 5
-        },
-        {
-          "name": "殺五社",
-          "count": 3
-        },
-        {
-          "name": "炫技射手",
-          "count": 3
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Draven19",
-          "name": "達瑞文",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_StrikersFlail",
-              "name": "打手連枷"
-            }
-          ]
-        },
-        {
-          "id": "DA_Kaisa19",
-          "name": "凱莎",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_GuinsoosRageblade",
-              "name": "鬼索的狂暴之刃"
-            },
-            {
-              "id": "DA_KrakensFury",
-              "name": "海妖之怒"
-            },
-            {
-              "id": "DA_LastWhisper",
-              "name": "最後耳語"
-            }
-          ]
-        },
-        {
-          "id": "DA_Braum19",
-          "name": "布郎姆",
-          "order": 3,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            },
-            {
-              "id": "DA_Crownguard",
-              "name": "皇冠守衛"
-            }
-          ]
-        },
-        {
-          "id": "DA_Yorick19",
-          "name": "約瑞科",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Gragas19",
-          "name": "古拉格斯",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Gnar19",
-          "name": "吶兒",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Olaf19",
-          "name": "歐拉夫",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.76,
-        "pickRate": 0.06,
-        "winRate": 11.25,
-        "top4Rate": 44.61,
-        "games": 13374
+        "winRate": 11.66,
+        "top4Rate": 44.26,
+        "games": 1715
       }
     },
     {
       "id": "ad07e5c7e2df505badc363190d2493a3",
       "name": "迅捷先鋒 婕莉",
-      "tier": "C",
+      "tier": "D",
       "strategy": "快速升等",
       "level": 9,
       "difficulty": "困難",
@@ -3337,758 +3896,11 @@
         }
       ],
       "stats": {
-        "avgPlace": 4.77,
-        "pickRate": 0.43,
-        "winRate": 16.67,
-        "top4Rate": 43.11,
-        "games": 101508
-      }
-    },
-    {
-      "id": "df571ca9ff8a19a04e05126c69aa82fd",
-      "name": "重裝戰士 悠咪",
-      "tier": "C",
-      "strategy": "快速升等",
-      "level": 8,
-      "difficulty": "普通",
-      "traits": [
-        {
-          "name": "奧術大師",
-          "count": 2
-        },
-        {
-          "name": "要不要來首安可曲",
-          "count": 2
-        },
-        {
-          "name": "IllBeats",
-          "count": 2
-        },
-        {
-          "name": "重裝戰士",
-          "count": 6
-        },
-        {
-          "name": "海灘流行樂",
-          "count": 3
-        },
-        {
-          "name": "R&B",
-          "count": 1
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Yuumi19",
-          "name": "悠咪",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_ArchangelsStaff",
-              "name": "大天使之杖"
-            },
-            {
-              "id": "DA_HextechGunblade",
-              "name": "海克斯科技槍刃"
-            },
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            }
-          ]
-        },
-        {
-          "id": "DA_Zac19",
-          "name": "札克",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Taliyah19",
-          "name": "塔莉雅",
-          "order": 3,
-          "items": [
-            {
-              "id": "DA_VoidStaff",
-              "name": "虛空之杖"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
-            }
-          ]
-        },
-        {
-          "id": "DA_Yorick19",
-          "name": "約瑞科",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_ThiefsGloves",
-              "name": "竊賊手套"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Vi19",
-          "name": "菲艾",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Braum19",
-          "name": "布郎姆",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Annie19",
-          "name": "安妮",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Taric19",
-          "name": "塔里克",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Mel19",
-          "name": "梅爾",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.77,
-        "pickRate": 0.01,
-        "winRate": 8.5,
-        "top4Rate": 44.56,
-        "games": 3095
-      }
-    },
-    {
-      "id": "1fc384a846adfbc1ac88954be19353e1",
-      "name": "奧術大師 汎",
-      "tier": "C",
-      "strategy": "快速升等",
-      "level": 9,
-      "difficulty": "困難",
-      "traits": [
-        {
-          "name": "奧術大師",
-          "count": 2
-        },
-        {
-          "name": "搖滾樂",
-          "count": 3
-        },
-        {
-          "name": "主唱",
-          "count": 2
-        },
-        {
-          "name": "心鋼之聲",
-          "count": 1
-        },
-        {
-          "name": "爵士樂",
-          "count": 2
-        },
-        {
-          "name": "殺戮者",
-          "count": 2
-        },
-        {
-          "name": "節奏大師",
-          "count": 1
-        },
-        {
-          "name": "叛徒",
-          "count": 2
-        },
-        {
-          "name": "R&B",
-          "count": 1
-        },
-        {
-          "name": "炫技射手",
-          "count": 2
-        },
-        {
-          "name": "古典樂",
-          "count": 2
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Vayne19",
-          "name": "汎",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_GuinsoosRageblade",
-              "name": "鬼索的狂暴之刃"
-            },
-            {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
-            },
-            {
-              "id": "DA_LastWhisper",
-              "name": "最後耳語"
-            }
-          ]
-        },
-        {
-          "id": "DA_Rell19",
-          "name": "銳兒",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Pyke19",
-          "name": "派克",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_EdgeOfNight",
-              "name": "夜色緣界"
-            },
-            {
-              "id": "DA_HandOfJustice",
-              "name": "正義手套"
-            },
-            {
-              "id": "DA_ThiefsGloves",
-              "name": "竊賊手套"
-            }
-          ]
-        },
-        {
-          "id": "DA_Vladimir19",
-          "name": "弗拉迪米爾",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
-            },
-            {
-              "id": "DA_BlueBuff",
-              "name": "藍Buff"
-            },
-            {
-              "id": "DA_AdaptiveHelm",
-              "name": "適性神盔"
-            }
-          ]
-        },
-        {
-          "id": "DA_Smeech19",
-          "name": "斯米奇",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Yone19",
-          "name": "犽凝",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Galio19",
-          "name": "加里歐",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Swain19",
-          "name": "斯溫",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Samira19",
-          "name": "煞蜜拉",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.8,
-        "pickRate": 0.07,
-        "winRate": 12.38,
-        "top4Rate": 43.03,
-        "games": 16668
-      }
-    },
-    {
-      "id": "b4714042a54e41c1ed86ac18e33bb252",
-      "name": "K/DA 凱莎",
-      "tier": "D",
-      "strategy": "重抽",
-      "level": 7,
-      "difficulty": "普通",
-      "traits": [
-        {
-          "name": "保鑣",
-          "count": 2
-        },
-        {
-          "name": "IllBeats",
-          "count": 2
-        },
-        {
-          "name": "重裝戰士",
-          "count": 2
-        },
-        {
-          "name": "K/DA",
-          "count": 7
-        },
-        {
-          "name": "炫技射手",
-          "count": 3
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Kaisa19",
-          "name": "凱莎",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_GuinsoosRageblade",
-              "name": "鬼索的狂暴之刃"
-            },
-            {
-              "id": "DA_LastWhisper",
-              "name": "最後耳語"
-            },
-            {
-              "id": "DA_KrakensFury",
-              "name": "海妖之怒"
-            }
-          ]
-        },
-        {
-          "id": "DA_Draven19",
-          "name": "達瑞文",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_BlueBuff",
-              "name": "藍Buff"
-            }
-          ]
-        },
-        {
-          "id": "DA_Braum19",
-          "name": "布郎姆",
-          "order": 3,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_Crownguard",
-              "name": "皇冠守衛"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Leona19",
-          "name": "雷歐娜",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Gragas19",
-          "name": "古拉格斯",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Samira19",
-          "name": "煞蜜拉",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Lillia19",
-          "name": "莉莉亞",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.81,
-        "pickRate": 0.02,
-        "winRate": 10.71,
-        "top4Rate": 44.06,
-        "games": 5004
-      }
-    },
-    {
-      "id": "9bccc97912817b23494e4e66ef938b6e",
-      "name": "重裝戰士 卡爾瑟斯",
-      "tier": "D",
-      "strategy": "重抽",
-      "level": 6,
-      "difficulty": "容易",
-      "traits": [
-        {
-          "name": "奧術大師",
-          "count": 2
-        },
-        {
-          "name": "重裝戰士",
-          "count": 6
-        },
-        {
-          "name": "殺五社",
-          "count": 3
-        },
-        {
-          "name": "獨立音樂",
-          "count": 1
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Karthus19",
-          "name": "卡爾瑟斯",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_StrikersFlail",
-              "name": "打手連枷"
-            }
-          ]
-        },
-        {
-          "id": "DA_Seraphine19_Indie",
-          "name": "瑟菈紛",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_VoidStaff",
-              "name": "虛空之杖"
-            },
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            }
-          ]
-        },
-        {
-          "id": "DA_Annie19",
-          "name": "安妮",
-          "order": 3,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Yorick19",
-          "name": "約瑞科",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_ThiefsGloves",
-              "name": "竊賊手套"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Taric19",
-          "name": "塔里克",
-          "order": 4,
-          "items": []
-        },
-        {
-          "id": "DA_Zac19",
-          "name": "札克",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Braum19",
-          "name": "布郎姆",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Olaf19",
-          "name": "歐拉夫",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.86,
-        "pickRate": 0.02,
-        "winRate": 7.64,
-        "top4Rate": 43.86,
-        "games": 4859
-      }
-    },
-    {
-      "id": "027d1e525e5459666bbec1fcb7659ee8",
-      "name": "古風 剎雅",
-      "tier": "D",
-      "strategy": "快速升等",
-      "level": 8,
-      "difficulty": "困難",
-      "traits": [
-        {
-          "name": "保鑣",
-          "count": 2
-        },
-        {
-          "name": "音樂界巨頭",
-          "count": 1
-        },
-        {
-          "name": "心鋼之聲",
-          "count": 2
-        },
-        {
-          "name": "古風",
-          "count": 4
-        },
-        {
-          "name": "金曲製造機",
-          "count": 2
-        },
-        {
-          "name": "風之女神",
-          "count": 1
-        },
-        {
-          "name": "經紀人",
-          "count": 3
-        },
-        {
-          "name": "8位元",
-          "count": 1
-        },
-        {
-          "name": "不世之才",
-          "count": 2
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Xayah19",
-          "name": "剎雅",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_LastWhisper",
-              "name": "最後耳語"
-            }
-          ]
-        },
-        {
-          "id": "DA_Wukong19",
-          "name": "悟空",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Janna19",
-          "name": "珍娜",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            }
-          ]
-        },
-        {
-          "id": "DA_LeeSin19",
-          "name": "李星",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_SteraksGage",
-              "name": "史特拉克手套"
-            },
-            {
-              "id": "DA_Bloodthirster",
-              "name": "嗜血者"
-            },
-            {
-              "id": "DA_EdgeOfNight",
-              "name": "夜色緣界"
-            }
-          ]
-        },
-        {
-          "id": "DA_DrMundo19",
-          "name": "蒙多醫生",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_MissFortune19",
-          "name": "好運姐",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Leona19",
-          "name": "雷歐娜",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Alune19",
-          "name": "亞盧妮",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_KSante19",
-          "name": "卡桑帝",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 4.88,
-        "pickRate": 0.18,
-        "winRate": 11.41,
-        "top4Rate": 41.34,
-        "games": 41523
+        "avgPlace": 4.83,
+        "pickRate": 0.35,
+        "winRate": 15.85,
+        "top4Rate": 41.95,
+        "games": 38734
       }
     },
     {
@@ -4204,12 +4016,12 @@
           "order": null,
           "items": [
             {
-              "id": "DA_SteraksGage",
-              "name": "史特拉克手套"
-            },
-            {
               "id": "DA_Bloodthirster",
               "name": "嗜血者"
+            },
+            {
+              "id": "DA_SteraksGage",
+              "name": "史特拉克手套"
             },
             {
               "id": "DA_TitansResolve",
@@ -4249,11 +4061,11 @@
         }
       ],
       "stats": {
-        "avgPlace": 4.98,
-        "pickRate": 0.04,
-        "winRate": 12.95,
-        "top4Rate": 39.33,
-        "games": 9444
+        "avgPlace": 4.84,
+        "pickRate": 0.03,
+        "winRate": 13.53,
+        "top4Rate": 42.09,
+        "games": 2889
       }
     },
     {
@@ -4386,100 +4198,88 @@
         }
       ],
       "stats": {
-        "avgPlace": 4.98,
-        "pickRate": 0.03,
-        "winRate": 7.49,
-        "top4Rate": 41.01,
-        "games": 7210
+        "avgPlace": 4.87,
+        "pickRate": 0.02,
+        "winRate": 9.26,
+        "top4Rate": 43.06,
+        "games": 2009
       }
     },
     {
-      "id": "c673975ab354fcc5a8179c1699b32927",
-      "name": "保鑣 阿璃/悠咪",
+      "id": "ad574cf568f28ab4445c3dec73ed0ebe",
+      "name": "要不要來首安可曲 伊澤瑞爾",
       "tier": "D",
-      "strategy": "快速升等",
-      "level": 8,
-      "difficulty": "普通",
+      "strategy": "重抽",
+      "level": 6,
+      "difficulty": "容易",
       "traits": [
         {
           "name": "保鑣",
           "count": 2
         },
         {
-          "name": "編舞者",
-          "count": 2
-        },
-        {
           "name": "要不要來首安可曲",
-          "count": 2
+          "count": 4
         },
         {
           "name": "主唱",
           "count": 2
         },
         {
-          "name": "合成波",
-          "count": 1
-        },
-        {
           "name": "心鋼之聲",
-          "count": 1
-        },
-        {
-          "name": "IllBeats",
-          "count": 2
+          "count": 3
         },
         {
           "name": "爵士樂",
           "count": 2
         },
         {
-          "name": "K/DA",
-          "count": 3
+          "name": "古典樂",
+          "count": 2
         }
       ],
       "units": [
         {
-          "id": "DA_19_Ahri",
-          "name": "阿璃",
+          "id": "DA_Ezreal19",
+          "name": "伊澤瑞爾",
           "order": 1,
           "items": [
             {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            },
+            {
+              "id": "DA_BlueBuff",
+              "name": "藍Buff"
+            },
+            {
+              "id": "DA_StrikersFlail",
+              "name": "打手連枷"
+            }
+          ]
+        },
+        {
+          "id": "DA_Lucian19",
+          "name": "路西恩",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
             },
             {
               "id": "DA_SpearOfShojin",
               "name": "精進之矛"
             },
             {
-              "id": "DA_RabadonsDeathcap",
-              "name": "死亡之帽"
+              "id": "DA_RedBuff",
+              "name": "紅Buff"
             }
           ]
         },
         {
-          "id": "DA_Yuumi19",
-          "name": "悠咪",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_VoidStaff",
-              "name": "虛空之杖"
-            },
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
-            },
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            }
-          ]
-        },
-        {
-          "id": "DA_Garen19",
-          "name": "蓋倫",
+          "id": "DA_Nasus19",
+          "name": "納瑟斯",
           "order": 3,
           "items": [
             {
@@ -4487,8 +4287,8 @@
               "name": "石像鬼磐核"
             },
             {
-              "id": "DA_SteraksGage",
-              "name": "史特拉克手套"
+              "id": "DA_Crownguard",
+              "name": "皇冠守衛"
             },
             {
               "id": "DA_WarmogsArmor",
@@ -4497,8 +4297,8 @@
           ]
         },
         {
-          "id": "DA_Leona19",
-          "name": "雷歐娜",
+          "id": "DA_KSante19",
+          "name": "卡桑帝",
           "order": null,
           "items": [
             {
@@ -4506,14 +4306,26 @@
               "name": "石像鬼磐核"
             },
             {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
               "id": "DA_Crownguard",
               "name": "皇冠守衛"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
             }
           ]
+        },
+        {
+          "id": "DA_Yuumi19",
+          "name": "悠咪",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Jhin19",
+          "name": "燼",
+          "order": null,
+          "items": []
         },
         {
           "id": "DA_Galio19",
@@ -4522,30 +4334,18 @@
           "items": []
         },
         {
-          "id": "DA_KSante19",
-          "name": "卡桑帝",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Lucian19",
-          "name": "路西恩",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Illaoi19",
-          "name": "伊羅旖",
+          "id": "DA_Sett19",
+          "name": "賽特",
           "order": null,
           "items": []
         }
       ],
       "stats": {
-        "avgPlace": 5.03,
-        "pickRate": 0.01,
-        "winRate": 10.47,
-        "top4Rate": 39.37,
-        "games": 2741
+        "avgPlace": 4.89,
+        "pickRate": 0.02,
+        "winRate": 4.56,
+        "top4Rate": 42.54,
+        "games": 2433
       }
     },
     {
@@ -4626,16 +4426,16 @@
           "order": null,
           "items": [
             {
+              "id": "DA_Morellonomicon",
+              "name": "黑魔禁書"
+            },
+            {
               "id": "DA_JeweledGauntlet",
               "name": "寶石手套"
             },
             {
               "id": "DA_EdgeOfNight",
               "name": "夜色緣界"
-            },
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
             }
           ]
         },
@@ -4649,12 +4449,12 @@
               "name": "史特拉克手套"
             },
             {
-              "id": "DA_Bloodthirster",
-              "name": "嗜血者"
-            },
-            {
               "id": "DA_HandOfJustice",
               "name": "正義手套"
+            },
+            {
+              "id": "DA_Bloodthirster",
+              "name": "嗜血者"
             }
           ]
         },
@@ -4684,85 +4484,90 @@
         }
       ],
       "stats": {
-        "avgPlace": 5.05,
-        "pickRate": 0.06,
-        "winRate": 8.94,
-        "top4Rate": 39.64,
-        "games": 14060
+        "avgPlace": 4.9,
+        "pickRate": 0.08,
+        "winRate": 10.37,
+        "top4Rate": 41.38,
+        "games": 8392
       }
     },
     {
-      "id": "7833cefc0035542079ceb83c0922cf87",
-      "name": "心鋼之聲 犽凝",
+      "id": "1fc384a846adfbc1ac88954be19353e1",
+      "name": "奧術大師 汎",
       "tier": "D",
       "strategy": "快速升等",
       "level": 8,
-      "difficulty": "普通",
+      "difficulty": "困難",
       "traits": [
         {
-          "name": "保鑣",
+          "name": "奧術大師",
+          "count": 2
+        },
+        {
+          "name": "搖滾樂",
+          "count": 3
+        },
+        {
+          "name": "主唱",
           "count": 2
         },
         {
           "name": "心鋼之聲",
-          "count": 5
+          "count": 1
         },
         {
-          "name": "經紀人",
+          "name": "爵士樂",
           "count": 2
         },
         {
           "name": "殺戮者",
-          "count": 4
+          "count": 2
         },
         {
-          "name": "不世之才",
+          "name": "節奏大師",
+          "count": 1
+        },
+        {
+          "name": "叛徒",
+          "count": 2
+        },
+        {
+          "name": "R&B",
+          "count": 1
+        },
+        {
+          "name": "炫技射手",
+          "count": 2
+        },
+        {
+          "name": "古典樂",
           "count": 2
         }
       ],
       "units": [
         {
-          "id": "DA_Yone19",
-          "name": "犽凝",
+          "id": "DA_Vayne19",
+          "name": "汎",
           "order": 1,
           "items": [
             {
-              "id": "DA_Bloodthirster",
-              "name": "嗜血者"
-            },
-            {
-              "id": "DA_TitansResolve",
-              "name": "泰坦的決意"
-            },
-            {
-              "id": "DA_SteraksGage",
-              "name": "史特拉克手套"
-            }
-          ]
-        },
-        {
-          "id": "DA_Yasuo19",
-          "name": "犽宿",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_HandOfJustice",
-              "name": "正義手套"
+              "id": "DA_GuinsoosRageblade",
+              "name": "鬼索的狂暴之刃"
             },
             {
               "id": "DA_InfinityEdge",
               "name": "無盡之刃"
             },
             {
-              "id": "DA_EdgeOfNight",
-              "name": "夜色緣界"
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
             }
           ]
         },
         {
-          "id": "DA_Leona19",
-          "name": "雷歐娜",
-          "order": null,
+          "id": "DA_Rell19",
+          "name": "銳兒",
+          "order": 2,
           "items": [
             {
               "id": "DA_GargoyleStoneplate",
@@ -4773,128 +4578,42 @@
               "name": "振奮盔甲"
             },
             {
-              "id": "DA_Crownguard",
-              "name": "皇冠守衛"
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
             }
           ]
         },
         {
-          "id": "DA_Aphelios19",
-          "name": "亞菲利歐",
+          "id": "DA_Pyke19",
+          "name": "派克",
           "order": null,
           "items": [
             {
-              "id": "DA_GuinsoosRageblade",
-              "name": "鬼索的狂暴之刃"
+              "id": "DA_EdgeOfNight",
+              "name": "夜色緣界"
             },
             {
-              "id": "DA_Mosher19_Emblem",
-              "name": "殺戮者徽章"
+              "id": "DA_SteraksGage",
+              "name": "史特拉克手套"
             },
             {
-              "id": "DA_LastWhisper",
-              "name": "最後耳語"
+              "id": "DA_ThiefsGloves",
+              "name": "竊賊手套"
             }
           ]
         },
         {
-          "id": "DA_KSante19",
-          "name": "卡桑帝",
-          "order": 3,
-          "items": []
-        },
-        {
-          "id": "DA_Alune19",
-          "name": "亞盧妮",
+          "id": "DA_Vladimir19",
+          "name": "弗拉迪米爾",
           "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Kayn19",
-          "name": "慨影",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Ekko19",
-          "name": "艾克",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 5.11,
-        "pickRate": 0.01,
-        "winRate": 6.07,
-        "top4Rate": 38.33,
-        "games": 2604
-      }
-    },
-    {
-      "id": "ad574cf568f28ab4445c3dec73ed0ebe",
-      "name": "要不要來首安可曲 伊澤瑞爾",
-      "tier": "D",
-      "strategy": "重抽",
-      "level": 6,
-      "difficulty": "容易",
-      "traits": [
-        {
-          "name": "保鑣",
-          "count": 2
-        },
-        {
-          "name": "要不要來首安可曲",
-          "count": 4
-        },
-        {
-          "name": "主唱",
-          "count": 2
-        },
-        {
-          "name": "心鋼之聲",
-          "count": 3
-        },
-        {
-          "name": "爵士樂",
-          "count": 2
-        },
-        {
-          "name": "古典樂",
-          "count": 2
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Ezreal19",
-          "name": "伊澤瑞爾",
-          "order": 1,
           "items": [
             {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
+              "id": "DA_Morellonomicon",
+              "name": "黑魔禁書"
             },
             {
               "id": "DA_BlueBuff",
               "name": "藍Buff"
-            },
-            {
-              "id": "DA_StrikersFlail",
-              "name": "打手連枷"
-            }
-          ]
-        },
-        {
-          "id": "DA_Lucian19",
-          "name": "路西恩",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_LastWhisper",
-              "name": "最後耳語"
-            },
-            {
-              "id": "DA_RedBuff",
-              "name": "紅Buff"
             },
             {
               "id": "DA_SpearOfShojin",
@@ -4903,52 +4622,14 @@
           ]
         },
         {
-          "id": "DA_Nasus19",
-          "name": "納瑟斯",
-          "order": 3,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_Crownguard",
-              "name": "皇冠守衛"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_KSante19",
-          "name": "卡桑帝",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_Crownguard",
-              "name": "皇冠守衛"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Yuumi19",
-          "name": "悠咪",
+          "id": "DA_Smeech19",
+          "name": "斯米奇",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_Jhin19",
-          "name": "燼",
+          "id": "DA_Yone19",
+          "name": "犽凝",
           "order": null,
           "items": []
         },
@@ -4959,165 +4640,28 @@
           "items": []
         },
         {
-          "id": "DA_Sett19",
-          "name": "賽特",
+          "id": "DA_Swain19",
+          "name": "斯溫",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Samira19",
+          "name": "煞蜜拉",
           "order": null,
           "items": []
         }
       ],
       "stats": {
-        "avgPlace": 5.11,
-        "pickRate": 0.02,
-        "winRate": 3.61,
-        "top4Rate": 38.15,
-        "games": 5651
+        "avgPlace": 4.94,
+        "pickRate": 0.04,
+        "winRate": 10.16,
+        "top4Rate": 40.42,
+        "games": 4500
       }
     },
     {
-      "id": "5418b5759ea5a975f441f43eedce6984",
-      "name": "True Damage 犽宿",
-      "tier": "D",
-      "strategy": "快速升等",
-      "level": 8,
-      "difficulty": "普通",
-      "traits": [
-        {
-          "name": "自由發揮",
-          "count": 1
-        },
-        {
-          "name": "心鋼之聲",
-          "count": 1
-        },
-        {
-          "name": "重裝戰士",
-          "count": 2
-        },
-        {
-          "name": "殺戮者",
-          "count": 2
-        },
-        {
-          "name": "叛徒",
-          "count": 2
-        },
-        {
-          "name": "True Damage",
-          "count": 5
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Yasuo19",
-          "name": "犽宿",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
-            },
-            {
-              "id": "DA_Bloodthirster",
-              "name": "嗜血者"
-            },
-            {
-              "id": "DA_SteraksGage",
-              "name": "史特拉克手套"
-            }
-          ]
-        },
-        {
-          "id": "DA_Yorick19",
-          "name": "約瑞科",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_Evenshroud",
-              "name": "均等法衣"
-            },
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Akali_TrueDamage19",
-          "name": "阿卡莉",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            },
-            {
-              "id": "DA_HandOfJustice",
-              "name": "正義手套"
-            },
-            {
-              "id": "DA_RabadonsDeathcap",
-              "name": "死亡之帽"
-            }
-          ]
-        },
-        {
-          "id": "DA_Yone19",
-          "name": "犽凝",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_TitansResolve",
-              "name": "泰坦的決意"
-            },
-            {
-              "id": "DA_Bloodthirster",
-              "name": "嗜血者"
-            },
-            {
-              "id": "DA_HandOfJustice",
-              "name": "正義手套"
-            }
-          ]
-        },
-        {
-          "id": "DA_Pyke19",
-          "name": "派克",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Ekko19",
-          "name": "艾克",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Qiyana19",
-          "name": "姬亞娜",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Kennen19",
-          "name": "凱能",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 5.13,
-        "pickRate": 0.03,
-        "winRate": 8.81,
-        "top4Rate": 36.98,
-        "games": 7306
-      }
-    },
-    {
-      "id": "92a6fb226c4ef8e566794da66c04bdf1",
+      "id": "f34afcc3b9101e5768edc13b5e04694f",
       "name": "心鋼之聲 亞菲利歐/亞盧妮",
       "tier": "D",
       "strategy": "快速升等",
@@ -5171,12 +4715,12 @@
           "order": 2,
           "items": [
             {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
               "id": "DA_Morellonomicon",
               "name": "黑魔禁書"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
             },
             {
               "id": "DA_JeweledGauntlet",
@@ -5198,8 +4742,8 @@
               "name": "夜色緣界"
             },
             {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
+              "id": "DA_HandOfJustice",
+              "name": "正義手套"
             }
           ]
         },
@@ -5213,14 +4757,20 @@
               "name": "石像鬼磐核"
             },
             {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
               "id": "DA_SpiritVisage",
               "name": "振奮盔甲"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
             }
           ]
+        },
+        {
+          "id": "DA_DrMundo19",
+          "name": "蒙多醫生",
+          "order": null,
+          "items": []
         },
         {
           "id": "DA_KSante19",
@@ -5245,20 +4795,299 @@
           "name": "慨影",
           "order": null,
           "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 5.03,
+        "pickRate": 0.11,
+        "winRate": 6.74,
+        "top4Rate": 39.05,
+        "games": 12231
+      }
+    },
+    {
+      "id": "78c9505013dbf509f02860a7d69f2e99",
+      "name": "要不要來首安可曲 剎雅",
+      "tier": "D",
+      "strategy": "快速升等",
+      "level": 8,
+      "difficulty": "普通",
+      "traits": [
+        {
+          "name": "要不要來首安可曲",
+          "count": 2
         },
         {
-          "id": "DA_DrMundo19",
-          "name": "蒙多醫生",
+          "name": "主唱",
+          "count": 2
+        },
+        {
+          "name": "心鋼之聲",
+          "count": 1
+        },
+        {
+          "name": "古風",
+          "count": 2
+        },
+        {
+          "name": "金曲製造機",
+          "count": 2
+        },
+        {
+          "name": "IllBeats",
+          "count": 2
+        },
+        {
+          "name": "爵士樂",
+          "count": 3
+        },
+        {
+          "name": "殺戮者",
+          "count": 2
+        },
+        {
+          "name": "節奏大師",
+          "count": 1
+        },
+        {
+          "name": "R&B",
+          "count": 1
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Xayah19",
+          "name": "剎雅",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            },
+            {
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
+            }
+          ]
+        },
+        {
+          "id": "DA_Yuumi19",
+          "name": "悠咪",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_Morellonomicon",
+              "name": "黑魔禁書"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_VoidStaff",
+              "name": "虛空之杖"
+            }
+          ]
+        },
+        {
+          "id": "DA_Wukong19",
+          "name": "悟空",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            }
+          ]
+        },
+        {
+          "id": "DA_Rell19",
+          "name": "銳兒",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Yone19",
+          "name": "犽凝",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Galio19",
+          "name": "加里歐",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Lucian19",
+          "name": "路西恩",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Illaoi19",
+          "name": "伊羅旖",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Smeech19",
+          "name": "斯米奇",
           "order": null,
           "items": []
         }
       ],
       "stats": {
-        "avgPlace": 5.24,
-        "pickRate": 0.08,
-        "winRate": 4.76,
-        "top4Rate": 34.86,
-        "games": 17990
+        "avgPlace": 5.04,
+        "pickRate": 0.01,
+        "winRate": 8.22,
+        "top4Rate": 39.7,
+        "games": 1582
+      }
+    },
+    {
+      "id": "94ad807aa0f2d21a4b8b18d72e0ceb82",
+      "name": "炫技射手 煞蜜拉",
+      "tier": "D",
+      "strategy": "重抽",
+      "level": 6,
+      "difficulty": "容易",
+      "traits": [
+        {
+          "name": "主唱",
+          "count": 3
+        },
+        {
+          "name": "IllBeats",
+          "count": 2
+        },
+        {
+          "name": "叛徒",
+          "count": 2
+        },
+        {
+          "name": "炫技射手",
+          "count": 3
+        },
+        {
+          "name": "古典樂",
+          "count": 2
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Samira19",
+          "name": "煞蜜拉",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            }
+          ]
+        },
+        {
+          "id": "DA_Illaoi19",
+          "name": "伊羅旖",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            },
+            {
+              "id": "DA_Crownguard",
+              "name": "皇冠守衛"
+            }
+          ]
+        },
+        {
+          "id": "DA_Qiyana19",
+          "name": "姬亞娜",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_HandOfJustice",
+              "name": "正義手套"
+            },
+            {
+              "id": "DA_EdgeOfNight",
+              "name": "夜色緣界"
+            },
+            {
+              "id": "DA_Bloodthirster",
+              "name": "嗜血者"
+            }
+          ]
+        },
+        {
+          "id": "DA_Thresh19",
+          "name": "瑟雷西",
+          "order": null,
+          "items": [
+            {
+              "id": "DA_SunfireCape",
+              "name": "日炎斗篷"
+            },
+            {
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
+            },
+            {
+              "id": "DA_GargoyleStoneplate",
+              "name": "石像鬼磐核"
+            }
+          ]
+        },
+        {
+          "id": "DA_Vayne19",
+          "name": "汎",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Draven19",
+          "name": "達瑞文",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Swain19",
+          "name": "斯溫",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": 5.37,
+        "pickRate": 0.02,
+        "winRate": 6.46,
+        "top4Rate": 33.77,
+        "games": 2354
       }
     },
     {
@@ -5299,6 +5128,25 @@
           ]
         },
         {
+          "id": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_JeweledGauntlet",
+              "name": "寶石手套"
+            },
+            {
+              "id": "DA_HandOfJustice",
+              "name": "正義手套"
+            },
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            }
+          ]
+        },
+        {
           "id": "DA_Leona19",
           "name": "雷歐娜",
           "order": null,
@@ -5331,46 +5179,21 @@
               "name": "無盡之刃"
             },
             {
-              "id": "DA_RedBuff",
-              "name": "紅Buff"
-            }
-          ]
-        },
-        {
-          "id": "DA_Evelynn19",
-          "name": "伊芙琳",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            },
-            {
               "id": "DA_HandOfJustice",
               "name": "正義手套"
-            },
-            {
-              "id": "DA_RabadonsDeathcap",
-              "name": "死亡之帽"
             }
           ]
         },
         {
           "id": "DA_Neeko19",
           "name": "妮可",
-          "order": 2,
+          "order": 3,
           "items": []
         },
         {
           "id": "DA_Lillia19",
           "name": "莉莉亞",
-          "order": 3,
-          "items": []
-        },
-        {
-          "id": "DA_Kaisa19",
-          "name": "凱莎",
-          "order": null,
+          "order": 4,
           "items": []
         },
         {
@@ -5378,319 +5201,20 @@
           "name": "古拉格斯",
           "order": null,
           "items": []
+        },
+        {
+          "id": "DA_Kaisa19",
+          "name": "凱莎",
+          "order": null,
+          "items": []
         }
       ],
       "stats": {
-        "avgPlace": 5.3,
+        "avgPlace": 5.42,
         "pickRate": 0.02,
-        "winRate": 6.1,
-        "top4Rate": 33.82,
-        "games": 5789
-      }
-    },
-    {
-      "id": "29b2a4ce945a28a31c21be5a9602411b",
-      "name": "保鑣 好運姐",
-      "tier": "D",
-      "strategy": "快速升等",
-      "level": 9,
-      "difficulty": "困難",
-      "traits": [
-        {
-          "name": "保鑣",
-          "count": 2
-        },
-        {
-          "name": "音樂界巨頭",
-          "count": 1
-        },
-        {
-          "name": "電子舞曲",
-          "count": 2
-        },
-        {
-          "name": "主唱",
-          "count": 2
-        },
-        {
-          "name": "金曲製造機",
-          "count": 2
-        },
-        {
-          "name": "爵士樂",
-          "count": 3
-        },
-        {
-          "name": "經紀人",
-          "count": 2
-        },
-        {
-          "name": "8位元",
-          "count": 1
-        },
-        {
-          "name": "迪斯可",
-          "count": 1
-        },
-        {
-          "name": "迅捷先鋒",
-          "count": 2
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_MissFortune19",
-          "name": "好運姐",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_LastWhisper",
-              "name": "最後耳語"
-            }
-          ]
-        },
-        {
-          "id": "DA_DrMundo19",
-          "name": "蒙多醫生",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Nunu19",
-          "name": "努努和威朗普",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
-            },
-            {
-              "id": "DA_ThiefsGloves",
-              "name": "竊賊手套"
-            },
-            {
-              "id": "DA_AdaptiveHelm",
-              "name": "適性神盔"
-            }
-          ]
-        },
-        {
-          "id": "DA_Vi19",
-          "name": "菲艾",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_Bloodthirster",
-              "name": "嗜血者"
-            },
-            {
-              "id": "DA_SteraksGage",
-              "name": "史特拉克手套"
-            },
-            {
-              "id": "DA_TitansResolve",
-              "name": "泰坦的決意"
-            }
-          ]
-        },
-        {
-          "id": "DA_Leona19",
-          "name": "雷歐娜",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Galio19",
-          "name": "加里歐",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Jax19",
-          "name": "賈克斯",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Bard19",
-          "name": "巴德",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Lucian19",
-          "name": "路西恩",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 5.91,
-        "pickRate": 0.02,
-        "winRate": 9.52,
-        "top4Rate": 23.49,
-        "games": 3929
-      }
-    },
-    {
-      "id": "0e7292874600af73310b3beafdada2cb",
-      "name": "奧術大師 梅爾",
-      "tier": "D",
-      "strategy": "快速升等",
-      "level": 8,
-      "difficulty": "普通",
-      "traits": [
-        {
-          "name": "奧術大師",
-          "count": 4
-        },
-        {
-          "name": "保鑣",
-          "count": 2
-        },
-        {
-          "name": "主唱",
-          "count": 2
-        },
-        {
-          "name": "心鋼之聲",
-          "count": 1
-        },
-        {
-          "name": "爵士樂",
-          "count": 2
-        },
-        {
-          "name": "節奏大師",
-          "count": 1
-        },
-        {
-          "name": "R&B",
-          "count": 2
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Mel19",
-          "name": "梅爾",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_VoidStaff",
-              "name": "虛空之杖"
-            }
-          ]
-        },
-        {
-          "id": "DA_Swain19",
-          "name": "斯溫",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_GargoyleStoneplate",
-              "name": "石像鬼磐核"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
-            }
-          ]
-        },
-        {
-          "id": "DA_Galio19",
-          "name": "加里歐",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Vladimir19",
-          "name": "弗拉迪米爾",
-          "order": null,
-          "items": [
-            {
-              "id": "DA_JeweledGauntlet",
-              "name": "寶石手套"
-            },
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_Morellonomicon",
-              "name": "黑魔禁書"
-            }
-          ]
-        },
-        {
-          "id": "DA_Rell19",
-          "name": "銳兒",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Leona19",
-          "name": "雷歐娜",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Bard19",
-          "name": "巴德",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_KSante19",
-          "name": "卡桑帝",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Annie19",
-          "name": "安妮",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": 6.2,
-        "pickRate": 0.01,
-        "winRate": 3.67,
-        "top4Rate": 19.12,
-        "games": 2835
+        "winRate": 5.25,
+        "top4Rate": 31.42,
+        "games": 2419
       }
     }
   ]
