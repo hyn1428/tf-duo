@@ -16,6 +16,10 @@ const DD = "https://ddragon.leagueoflegends.com/cdn";
 const VERSIONS_URL = "https://ddragon.leagueoflegends.com/api/versions.json";
 const OPGG_SET_BASE = "https://op.gg/zh-tw/tft/set";
 const OPGG_COMPS_URL = "https://op.gg/zh-tw/tft/meta-trends/comps";
+const METATFT_LOOKUP_URL = (setNumber) =>
+  `https://data.metatft.com/lookups/TFTSet${setNumber}_latest_zh_tw.json`;
+const CDRAGON_PLANNER_URL =
+  "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/tftchampions-teamplanner.json";
 const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 
@@ -106,6 +110,55 @@ function detectSetNumber(championIds) {
     }
   }
   return best;
+}
+
+/**
+ * 抓取當前賽季每隻棋子的官方 Team Planner 十六進位編碼（供「選擇即複製遊戲陣容代碼」使用）。
+ * 優先使用 MetaTFT 當季 lookup，備援使用 CommunityDragon tftchampions-teamplanner.json。
+ */
+async function fetchPlannerCodes(setNumber, championIdSet) {
+  const codes = {};
+  try {
+    const lookup = await fetchJson(METATFT_LOOKUP_URL(setNumber), 2);
+    const list = Array.isArray(lookup?.units) ? lookup.units : [];
+    for (const unit of list) {
+      const id = unit?.apiName;
+      const rawCode = unit?.code;
+      if (!id || !championIdSet.has(id) || rawCode === null || rawCode === undefined) continue;
+      if (typeof rawCode === "number" && Number.isFinite(rawCode)) {
+        codes[id] = rawCode.toString(16).toLowerCase().padStart(rawCode > 0xff ? 3 : 2, "0");
+      } else if (typeof rawCode === "string" && /^[0-9a-f]{2,3}$/i.test(rawCode.trim())) {
+        codes[id] = rawCode.trim().toLowerCase();
+      }
+    }
+    if (Object.keys(codes).length >= 20) {
+      return codes;
+    }
+  } catch (error) {
+    console.warn(`[update] MetaTFT plannerCodes 抓取失敗，改試備援：${error.message}`);
+  }
+
+  try {
+    const cdragon = await fetchJson(CDRAGON_PLANNER_URL, 2);
+    const entries = cdragon?.[`TFTSet${setNumber}`];
+    if (Array.isArray(entries)) {
+      const maxVal = entries.reduce(
+        (max, entry) => (typeof entry?.team_planner_code === "number" ? Math.max(max, entry.team_planner_code) : max),
+        0,
+      );
+      const width = maxVal > 0xff ? 3 : 2;
+      for (const entry of entries) {
+        const id = entry?.character_id;
+        const num = entry?.team_planner_code;
+        if (!id || !championIdSet.has(id) || typeof num !== "number" || num <= 0) continue;
+        codes[id] = num.toString(16).toLowerCase().padStart(width, "0");
+      }
+    }
+  } catch (error) {
+    console.warn(`[update] CommunityDragon plannerCodes 備援抓取失敗：${error.message}`);
+  }
+
+  return codes;
 }
 
 function parseOpggTraits(html, traitNames) {
@@ -251,12 +304,25 @@ async function main() {
     if (covered < 20) {
       console.warn(`[update] traits 覆蓋數過低（${covered}），保留舊檔不覆寫`);
     } else {
+      let plannerCodes = await fetchPlannerCodes(setNumber, championIdSet);
+      if (Object.keys(plannerCodes).length < 20) {
+        // Preserve previous plannerCodes if upstream hasn't published them yet.
+        try {
+          const existing = JSON.parse(fs.readFileSync(path.join(outDir, "traits.json"), "utf8"));
+          if (existing?.set === setNumber && existing?.plannerCodes) {
+            plannerCodes = existing.plannerCodes;
+          }
+        } catch {
+          /* ignore */
+        }
+      }
       const traitsPayload = {
         version,
         set: setNumber,
         updatedAt: new Date().toISOString(),
         source: `op.gg/zh-tw/tft/set/${setNumber} + Data Dragon ${version}`,
         champions: mapping,
+        ...(Object.keys(plannerCodes).length > 0 ? { plannerCodes } : {}),
       };
       const changed = writeJsonIfChanged(path.join(outDir, "traits.json"), traitsPayload, "updatedAt");
       if (mirrorDir) {
@@ -267,7 +333,9 @@ async function main() {
           "utf8",
         );
       }
-      console.log(`[update] traits.json ${changed ? "已更新" : "無變動"}（${covered} 隻棋子已對應羈絆）`);
+      console.log(
+        `[update] traits.json ${changed ? "已更新" : "無變動"}（${covered} 隻棋子已對應羈絆，${Object.keys(plannerCodes).length} 隻含遊戲陣容代碼）`,
+      );
     }
   } catch (error) {
     console.warn(`[update] traits.json 更新失敗，保留舊檔：${error.message}`);
