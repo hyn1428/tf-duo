@@ -1,7 +1,7 @@
 {
   "version": "16.24.1",
   "set": "19",
-  "updatedAt": "2026-12-15T14:53:10.986Z",
+  "updatedAt": "2026-12-22T01:57:04.566Z",
   "source": "op.gg/zh-tw/tft/set/19 + Data Dragon 16.24.1",
   "champions": {
     "DA_BaronNashor19": [
@@ -46,6 +46,7 @@
       "DA_Heavenscale19"
     ],
     "DA_MissFortune19": [
+      "DA_MissFortune19_UniqueTrait",
       "DA_Hitmaker19"
     ],
     "DA_Mordekaiser19": [
