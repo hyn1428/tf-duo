@@ -4,7 +4,7 @@
   "patch": "19.2",
   "region": "全球",
   "tierFilter": "菁英推薦",
-  "generatedAt": "2026-12-23T00:07:17.847Z",
+  "generatedAt": "2026-12-23T23:56:26.817Z",
   "comps": [
     {
       "id": "17",
@@ -16547,6 +16547,632 @@
       }
     },
     {
+      "id": "24",
+      "name": "銀織黎明伊澤瑞爾重抽",
+      "tier": "B",
+      "strategy": "2費重抽",
+      "level": null,
+      "difficulty": "",
+      "traits": [
+        {
+          "name": "要不要來首安可曲",
+          "count": 4
+        },
+        {
+          "name": "心鋼之聲",
+          "count": 3
+        },
+        {
+          "name": "保鑣",
+          "count": 2
+        },
+        {
+          "name": "主唱",
+          "count": 2
+        },
+        {
+          "name": "爵士樂",
+          "count": 2
+        },
+        {
+          "name": "古典樂",
+          "count": 2
+        }
+      ],
+      "units": [
+        {
+          "id": "DA_Ezreal19",
+          "name": "伊澤瑞爾",
+          "order": 1,
+          "items": [
+            {
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            },
+            {
+              "id": "DA_BlueBuff",
+              "name": "藍Buff"
+            },
+            {
+              "id": "DA_Artifact_SilvermereDawn",
+              "name": "銀織黎明"
+            }
+          ]
+        },
+        {
+          "id": "DA_Nasus19",
+          "name": "納瑟斯",
+          "order": 2,
+          "items": [
+            {
+              "id": "DA_SunfireCape",
+              "name": "日炎斗篷"
+            },
+            {
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
+            },
+            {
+              "id": "DA_Crownguard",
+              "name": "皇冠守衛"
+            }
+          ]
+        },
+        {
+          "id": "DA_Lucian19",
+          "name": "路西恩",
+          "order": 3,
+          "items": [
+            {
+              "id": "DA_SpearOfShojin",
+              "name": "精進之矛"
+            },
+            {
+              "id": "DA_InfinityEdge",
+              "name": "無盡之刃"
+            },
+            {
+              "id": "DA_LastWhisper",
+              "name": "最後耳語"
+            }
+          ]
+        },
+        {
+          "id": "DA_Yuumi19",
+          "name": "悠咪",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Jhin19",
+          "name": "燼",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Galio19",
+          "name": "加里歐",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_KSante19",
+          "name": "卡桑帝",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Sett19",
+          "name": "賽特",
+          "order": null,
+          "items": []
+        }
+      ],
+      "stats": {
+        "avgPlace": null,
+        "pickRate": null,
+        "winRate": null,
+        "top4Rate": null,
+        "games": null
+      },
+      "guide": {
+        "summary": "僅在持有銀織黎明時",
+        "damageType": "AD",
+        "isReroll": true,
+        "costFocus": [
+          2
+        ],
+        "boards": [
+          {
+            "id": "default",
+            "label": "預設",
+            "traits": [
+              {
+                "name": "要不要來首安可曲",
+                "count": 4,
+                "style": 4,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/encore.svg"
+              },
+              {
+                "name": "心鋼之聲",
+                "count": 3,
+                "style": 3,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/heartsteel.svg"
+              },
+              {
+                "name": "保鑣",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/bodyguard.svg"
+              },
+              {
+                "name": "主唱",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/frontman.svg"
+              },
+              {
+                "name": "爵士樂",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/jazz.svg"
+              },
+              {
+                "name": "古典樂",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/classical.svg"
+              }
+            ],
+            "board": [
+              {
+                "id": "DA_Nasus19",
+                "name": "納瑟斯",
+                "cost": 2,
+                "row": 3,
+                "col": 4,
+                "stars": 3,
+                "items": [
+                  {
+                    "id": "DA_SunfireCape",
+                    "name": "日炎斗篷",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SunfireCape.png"
+                  },
+                  {
+                    "id": "DA_WarmogsArmor",
+                    "name": "好戰者鎧甲",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
+                  },
+                  {
+                    "id": "DA_Crownguard",
+                    "name": "皇冠守衛",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Crownguard.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Sett19",
+                "name": "賽特",
+                "cost": 1,
+                "row": 3,
+                "col": 3,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Ezreal19",
+                "name": "伊澤瑞爾",
+                "cost": 2,
+                "row": 0,
+                "col": 6,
+                "stars": 3,
+                "carry": true,
+                "items": [
+                  {
+                    "id": "DA_InfinityEdge",
+                    "name": "無盡之刃",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
+                  },
+                  {
+                    "id": "DA_BlueBuff",
+                    "name": "藍Buff",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_BlueBuff.png"
+                  },
+                  {
+                    "id": "DA_Artifact_SilvermereDawn",
+                    "name": "銀織黎明",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_SilvermereDawn.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Lucian19",
+                "name": "路西恩",
+                "cost": 2,
+                "row": 0,
+                "col": 5,
+                "stars": 3,
+                "items": [
+                  {
+                    "id": "DA_SpearOfShojin",
+                    "name": "精進之矛",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpearOfShojin.png"
+                  },
+                  {
+                    "id": "DA_InfinityEdge",
+                    "name": "無盡之刃",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
+                  },
+                  {
+                    "id": "DA_LastWhisper",
+                    "name": "最後耳語",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_LastWhisper.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Galio19",
+                "name": "加里歐",
+                "cost": 3,
+                "row": 3,
+                "col": 1,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_KSante19",
+                "name": "卡桑帝",
+                "cost": 3,
+                "row": 3,
+                "col": 2,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Yuumi19",
+                "name": "悠咪",
+                "cost": 4,
+                "row": 0,
+                "col": 0,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Jhin19",
+                "name": "燼",
+                "cost": 4,
+                "row": 0,
+                "col": 2,
+                "stars": 2,
+                "items": []
+              }
+            ]
+          },
+          {
+            "id": "00tc6ike",
+            "label": "以伊羅旖取代加里歐",
+            "traits": [
+              {
+                "name": "要不要來首安可曲",
+                "count": 4,
+                "style": 4,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/encore.svg"
+              },
+              {
+                "name": "心鋼之聲",
+                "count": 3,
+                "style": 3,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/heartsteel.svg"
+              },
+              {
+                "name": "保鑣",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/bodyguard.svg"
+              },
+              {
+                "name": "主唱",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/frontman.svg"
+              },
+              {
+                "name": "IllBeats",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/illbeats.svg"
+              },
+              {
+                "name": "古典樂",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/classical.svg"
+              }
+            ],
+            "board": [
+              {
+                "id": "DA_Nasus19",
+                "name": "納瑟斯",
+                "cost": 2,
+                "row": 3,
+                "col": 4,
+                "stars": 3,
+                "items": [
+                  {
+                    "id": "DA_SunfireCape",
+                    "name": "日炎斗篷",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SunfireCape.png"
+                  },
+                  {
+                    "id": "DA_WarmogsArmor",
+                    "name": "好戰者鎧甲",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
+                  },
+                  {
+                    "id": "DA_Crownguard",
+                    "name": "皇冠守衛",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Crownguard.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Sett19",
+                "name": "賽特",
+                "cost": 1,
+                "row": 3,
+                "col": 3,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Ezreal19",
+                "name": "伊澤瑞爾",
+                "cost": 2,
+                "row": 0,
+                "col": 6,
+                "stars": 3,
+                "carry": true,
+                "items": [
+                  {
+                    "id": "DA_InfinityEdge",
+                    "name": "無盡之刃",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
+                  },
+                  {
+                    "id": "DA_BlueBuff",
+                    "name": "藍Buff",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_BlueBuff.png"
+                  },
+                  {
+                    "id": "DA_Artifact_SilvermereDawn",
+                    "name": "銀織黎明",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_SilvermereDawn.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Lucian19",
+                "name": "路西恩",
+                "cost": 2,
+                "row": 0,
+                "col": 5,
+                "stars": 3,
+                "items": [
+                  {
+                    "id": "DA_SpearOfShojin",
+                    "name": "精進之矛",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpearOfShojin.png"
+                  },
+                  {
+                    "id": "DA_InfinityEdge",
+                    "name": "無盡之刃",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
+                  },
+                  {
+                    "id": "DA_LastWhisper",
+                    "name": "最後耳語",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_LastWhisper.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_KSante19",
+                "name": "卡桑帝",
+                "cost": 3,
+                "row": 3,
+                "col": 2,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Yuumi19",
+                "name": "悠咪",
+                "cost": 4,
+                "row": 0,
+                "col": 0,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Jhin19",
+                "name": "燼",
+                "cost": 4,
+                "row": 0,
+                "col": 2,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Illaoi19",
+                "name": "伊羅旖",
+                "cost": 2,
+                "row": 3,
+                "col": 1,
+                "stars": 3,
+                "items": []
+              }
+            ]
+          }
+        ],
+        "augmentGuide": "選擇有助升至3星的強化裝置或裝備。",
+        "augmentPriority": [
+          "金幣",
+          "裝備",
+          "戰鬥"
+        ],
+        "augments": [
+          {
+            "key": "S19_PandorasBench",
+            "name": "潘朵拉的備戰區",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/pandoras-bench.jpg",
+            "rarity": 1,
+            "tierIndex": 0
+          },
+          {
+            "key": "S19_ComponentQuestSword",
+            "name": "殺出血路",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/carvea-path.jpg",
+            "rarity": 1,
+            "tierIndex": 0
+          },
+          {
+            "key": "S19_ArmyBuilding",
+            "name": "建立團隊",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/army-building.jpg",
+            "rarity": 1,
+            "tierIndex": 0
+          },
+          {
+            "key": "S19_Expedition",
+            "name": "遠征",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/expedition.jpg",
+            "rarity": 1,
+            "tierIndex": 0
+          },
+          {
+            "key": "S19_SmallSquad",
+            "name": "小分隊",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg",
+            "rarity": 2,
+            "tierIndex": 1
+          },
+          {
+            "key": "S19_HeroicgrabbagPlusPlus",
+            "name": "英雄禮包++",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/heroic-grab-bag-plus.jpg",
+            "rarity": 2,
+            "tierIndex": 1
+          },
+          {
+            "key": "S19_portableforge2.tft_set6",
+            "name": "攜帶型打鐵舖",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/portable-forge.jpg",
+            "rarity": 2,
+            "tierIndex": 1
+          },
+          {
+            "key": "S19_radiantrelic-iii.tft_set6_stage2",
+            "name": "聖物抉擇",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/radiant-relics.jpg",
+            "rarity": 3,
+            "tierIndex": 2
+          },
+          {
+            "key": "S19_GoldenGamblePlus",
+            "name": "黃金豪賭+",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/golden-gamble.jpg",
+            "rarity": 3,
+            "tierIndex": 2
+          }
+        ],
+        "coreItems": [
+          {
+            "key": "ornn-silvermere-dawn",
+            "name": "銀織黎明",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_SilvermereDawn.png"
+          },
+          {
+            "key": "TFT_Item_BlueBuff",
+            "name": "藍Buff",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_BlueBuff.png"
+          },
+          {
+            "key": "TFT_Item_InfinityEdge",
+            "name": "無盡之刃",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
+          }
+        ],
+        "itemRows": {
+          "components": [
+            {
+              "type": "item",
+              "key": "TFT_Item_BFSword",
+              "name": "暴風之劍",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_BFSword.png"
+            },
+            {
+              "type": "op",
+              "value": "="
+            },
+            {
+              "type": "item",
+              "key": "TFT_Item_SparringGloves",
+              "name": "格鬥手套",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_SparringGloves.png"
+            },
+            {
+              "type": "op",
+              "value": ">"
+            },
+            {
+              "type": "item",
+              "key": "TFT_Item_RecurveBow",
+              "name": "反曲弓",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_RecurveBow.png"
+            }
+          ],
+          "artifacts": [
+            {
+              "type": "item",
+              "key": "ornn-silvermere-dawn",
+              "name": "銀織黎明",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_SilvermereDawn.png"
+            },
+            {
+              "type": "op",
+              "value": ">"
+            },
+            {
+              "type": "item",
+              "key": "ornn-pbedawncore",
+              "name": "破曉之核",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_Dawncore.png"
+            }
+          ],
+          "emblems": [],
+          "radiant": [
+            {
+              "type": "item",
+              "key": "radiant-blue-buff",
+              "name": "聖光藍Buff",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_BlueBuffRadiant.png"
+            },
+            {
+              "type": "op",
+              "value": ">"
+            },
+            {
+              "type": "item",
+              "key": "radiant-infinity-edge",
+              "name": "聖光無盡之刃",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdgeRadiant.png"
+            }
+          ]
+        },
+        "unlockChampions": []
+      }
+    },
+    {
       "id": "37",
       "name": "英雄強化賽特",
       "tier": "B",
@@ -22020,622 +22646,6 @@
             ]
           }
         ]
-      }
-    },
-    {
-      "id": "24",
-      "name": "要不要來首安可曲重抽",
-      "tier": "C",
-      "strategy": "2費重抽",
-      "level": null,
-      "difficulty": "",
-      "traits": [
-        {
-          "name": "要不要來首安可曲",
-          "count": 4
-        },
-        {
-          "name": "心鋼之聲",
-          "count": 3
-        },
-        {
-          "name": "保鑣",
-          "count": 2
-        },
-        {
-          "name": "主唱",
-          "count": 2
-        },
-        {
-          "name": "爵士樂",
-          "count": 2
-        },
-        {
-          "name": "古典樂",
-          "count": 2
-        }
-      ],
-      "units": [
-        {
-          "id": "DA_Ezreal19",
-          "name": "伊澤瑞爾",
-          "order": 1,
-          "items": [
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
-            },
-            {
-              "id": "DA_StrikersFlail",
-              "name": "打手連枷"
-            }
-          ]
-        },
-        {
-          "id": "DA_Nasus19",
-          "name": "納瑟斯",
-          "order": 2,
-          "items": [
-            {
-              "id": "DA_SunfireCape",
-              "name": "日炎斗篷"
-            },
-            {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
-            },
-            {
-              "id": "DA_Crownguard",
-              "name": "皇冠守衛"
-            }
-          ]
-        },
-        {
-          "id": "DA_Lucian19",
-          "name": "路西恩",
-          "order": 3,
-          "items": [
-            {
-              "id": "DA_SpearOfShojin",
-              "name": "精進之矛"
-            },
-            {
-              "id": "DA_InfinityEdge",
-              "name": "無盡之刃"
-            },
-            {
-              "id": "DA_LastWhisper",
-              "name": "最後耳語"
-            }
-          ]
-        },
-        {
-          "id": "DA_Yuumi19",
-          "name": "悠咪",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Jhin19",
-          "name": "燼",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Galio19",
-          "name": "加里歐",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_KSante19",
-          "name": "卡桑帝",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Sett19",
-          "name": "賽特",
-          "order": null,
-          "items": []
-        }
-      ],
-      "stats": {
-        "avgPlace": null,
-        "pickRate": null,
-        "winRate": null,
-        "top4Rate": null,
-        "games": null
-      },
-      "guide": {
-        "summary": "簡單強力的2費重抽陣容",
-        "damageType": "AD",
-        "isReroll": true,
-        "costFocus": [
-          2
-        ],
-        "boards": [
-          {
-            "id": "default",
-            "label": "預設",
-            "traits": [
-              {
-                "name": "要不要來首安可曲",
-                "count": 4,
-                "style": 4,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/encore.svg"
-              },
-              {
-                "name": "心鋼之聲",
-                "count": 3,
-                "style": 3,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/heartsteel.svg"
-              },
-              {
-                "name": "保鑣",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/bodyguard.svg"
-              },
-              {
-                "name": "主唱",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/frontman.svg"
-              },
-              {
-                "name": "爵士樂",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/jazz.svg"
-              },
-              {
-                "name": "古典樂",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/classical.svg"
-              }
-            ],
-            "board": [
-              {
-                "id": "DA_Nasus19",
-                "name": "納瑟斯",
-                "cost": 2,
-                "row": 3,
-                "col": 4,
-                "stars": 3,
-                "items": [
-                  {
-                    "id": "DA_SunfireCape",
-                    "name": "日炎斗篷",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SunfireCape.png"
-                  },
-                  {
-                    "id": "DA_WarmogsArmor",
-                    "name": "好戰者鎧甲",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
-                  },
-                  {
-                    "id": "DA_Crownguard",
-                    "name": "皇冠守衛",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Crownguard.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Sett19",
-                "name": "賽特",
-                "cost": 1,
-                "row": 3,
-                "col": 3,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Ezreal19",
-                "name": "伊澤瑞爾",
-                "cost": 2,
-                "row": 0,
-                "col": 6,
-                "stars": 3,
-                "carry": true,
-                "items": [
-                  {
-                    "id": "DA_SpearOfShojin",
-                    "name": "精進之矛",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpearOfShojin.png"
-                  },
-                  {
-                    "id": "DA_InfinityEdge",
-                    "name": "無盡之刃",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
-                  },
-                  {
-                    "id": "DA_StrikersFlail",
-                    "name": "打手連枷",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_StrikersFlail.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Lucian19",
-                "name": "路西恩",
-                "cost": 2,
-                "row": 0,
-                "col": 5,
-                "stars": 3,
-                "items": [
-                  {
-                    "id": "DA_SpearOfShojin",
-                    "name": "精進之矛",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpearOfShojin.png"
-                  },
-                  {
-                    "id": "DA_InfinityEdge",
-                    "name": "無盡之刃",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
-                  },
-                  {
-                    "id": "DA_LastWhisper",
-                    "name": "最後耳語",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_LastWhisper.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Galio19",
-                "name": "加里歐",
-                "cost": 3,
-                "row": 3,
-                "col": 1,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_KSante19",
-                "name": "卡桑帝",
-                "cost": 3,
-                "row": 3,
-                "col": 2,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Yuumi19",
-                "name": "悠咪",
-                "cost": 4,
-                "row": 0,
-                "col": 0,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Jhin19",
-                "name": "燼",
-                "cost": 4,
-                "row": 0,
-                "col": 2,
-                "stars": 2,
-                "items": []
-              }
-            ]
-          },
-          {
-            "id": "00tc6ike",
-            "label": "以伊羅旖取代加里歐",
-            "traits": [
-              {
-                "name": "要不要來首安可曲",
-                "count": 4,
-                "style": 4,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/encore.svg"
-              },
-              {
-                "name": "心鋼之聲",
-                "count": 3,
-                "style": 3,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/heartsteel.svg"
-              },
-              {
-                "name": "保鑣",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/bodyguard.svg"
-              },
-              {
-                "name": "主唱",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/frontman.svg"
-              },
-              {
-                "name": "IllBeats",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/illbeats.svg"
-              },
-              {
-                "name": "古典樂",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/classical.svg"
-              }
-            ],
-            "board": [
-              {
-                "id": "DA_Nasus19",
-                "name": "納瑟斯",
-                "cost": 2,
-                "row": 3,
-                "col": 4,
-                "stars": 3,
-                "items": [
-                  {
-                    "id": "DA_SunfireCape",
-                    "name": "日炎斗篷",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SunfireCape.png"
-                  },
-                  {
-                    "id": "DA_WarmogsArmor",
-                    "name": "好戰者鎧甲",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
-                  },
-                  {
-                    "id": "DA_Crownguard",
-                    "name": "皇冠守衛",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Crownguard.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Sett19",
-                "name": "賽特",
-                "cost": 1,
-                "row": 3,
-                "col": 3,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Ezreal19",
-                "name": "伊澤瑞爾",
-                "cost": 2,
-                "row": 0,
-                "col": 6,
-                "stars": 3,
-                "carry": true,
-                "items": [
-                  {
-                    "id": "DA_SpearOfShojin",
-                    "name": "精進之矛",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpearOfShojin.png"
-                  },
-                  {
-                    "id": "DA_InfinityEdge",
-                    "name": "無盡之刃",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
-                  },
-                  {
-                    "id": "DA_StrikersFlail",
-                    "name": "打手連枷",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_StrikersFlail.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Lucian19",
-                "name": "路西恩",
-                "cost": 2,
-                "row": 0,
-                "col": 5,
-                "stars": 3,
-                "items": [
-                  {
-                    "id": "DA_SpearOfShojin",
-                    "name": "精進之矛",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpearOfShojin.png"
-                  },
-                  {
-                    "id": "DA_InfinityEdge",
-                    "name": "無盡之刃",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
-                  },
-                  {
-                    "id": "DA_LastWhisper",
-                    "name": "最後耳語",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_LastWhisper.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_KSante19",
-                "name": "卡桑帝",
-                "cost": 3,
-                "row": 3,
-                "col": 2,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Yuumi19",
-                "name": "悠咪",
-                "cost": 4,
-                "row": 0,
-                "col": 0,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Jhin19",
-                "name": "燼",
-                "cost": 4,
-                "row": 0,
-                "col": 2,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Illaoi19",
-                "name": "伊羅旖",
-                "cost": 2,
-                "row": 3,
-                "col": 1,
-                "stars": 3,
-                "items": []
-              }
-            ]
-          }
-        ],
-        "augmentGuide": "選擇有助升至3星的強化裝置或裝備。",
-        "augmentPriority": [
-          "金幣",
-          "裝備",
-          "戰鬥"
-        ],
-        "augments": [
-          {
-            "key": "S19_PandorasBench",
-            "name": "潘朵拉的備戰區",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/pandoras-bench.jpg",
-            "rarity": 1,
-            "tierIndex": 0
-          },
-          {
-            "key": "S19_ComponentQuestSword",
-            "name": "殺出血路",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/carvea-path.jpg",
-            "rarity": 1,
-            "tierIndex": 0
-          },
-          {
-            "key": "S19_ArmyBuilding",
-            "name": "建立團隊",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/army-building.jpg",
-            "rarity": 1,
-            "tierIndex": 0
-          },
-          {
-            "key": "S19_Expedition",
-            "name": "遠征",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/expedition.jpg",
-            "rarity": 1,
-            "tierIndex": 0
-          },
-          {
-            "key": "S19_CalculatedLoss_1654642247",
-            "name": "這次戰敗也在計算之中",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/calculated-loss.jpg",
-            "rarity": 2,
-            "tierIndex": 1
-          },
-          {
-            "key": "S19_SmallSquad",
-            "name": "小分隊",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg",
-            "rarity": 2,
-            "tierIndex": 1
-          },
-          {
-            "key": "S19_HeroicgrabbagPlusPlus",
-            "name": "英雄禮包++",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/heroic-grab-bag-plus.jpg",
-            "rarity": 2,
-            "tierIndex": 1
-          },
-          {
-            "key": "S19_cybernetic2.tft_set6",
-            "name": "模控機械移植",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/cybernetic-implants2.jpg",
-            "rarity": 2,
-            "tierIndex": 1
-          },
-          {
-            "key": "S19_radiantrelic-iii.tft_set6_stage2",
-            "name": "聖物抉擇",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/radiant-relics.jpg",
-            "rarity": 3,
-            "tierIndex": 2
-          }
-        ],
-        "coreItems": [
-          {
-            "key": "TFT_Item_InfinityEdge",
-            "name": "無盡之刃",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
-          },
-          {
-            "key": "TFT_Item_SpearOfShojin",
-            "name": "精進之矛",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpearOfShojin.png"
-          },
-          {
-            "key": "TFT_Item_LastWhisper",
-            "name": "最後耳語",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_LastWhisper.png"
-          }
-        ],
-        "itemRows": {
-          "components": [
-            {
-              "type": "item",
-              "key": "TFT_Item_BFSword",
-              "name": "暴風之劍",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_BFSword.png"
-            },
-            {
-              "type": "op",
-              "value": "="
-            },
-            {
-              "type": "item",
-              "key": "TFT_Item_SparringGloves",
-              "name": "格鬥手套",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_SparringGloves.png"
-            },
-            {
-              "type": "op",
-              "value": ">"
-            },
-            {
-              "type": "item",
-              "key": "TFT_Item_RecurveBow",
-              "name": "反曲弓",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_RecurveBow.png"
-            }
-          ],
-          "artifacts": [
-            {
-              "type": "item",
-              "key": "ornn-silvermere-dawn",
-              "name": "銀織黎明",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_SilvermereDawn.png"
-            },
-            {
-              "type": "op",
-              "value": ">"
-            },
-            {
-              "type": "item",
-              "key": "ornn-pbedawncore",
-              "name": "破曉之核",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_Dawncore.png"
-            }
-          ],
-          "emblems": [],
-          "radiant": [
-            {
-              "type": "item",
-              "key": "radiant-blue-buff",
-              "name": "聖光藍Buff",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_BlueBuffRadiant.png"
-            }
-          ]
-        },
-        "unlockChampions": []
       }
     },
     {
