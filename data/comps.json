@@ -4,7 +4,7 @@
   "patch": "19.2",
   "region": "全球",
   "tierFilter": "菁英推薦",
-  "generatedAt": "2026-12-26T23:19:38.478Z",
+  "generatedAt": "2026-12-29T02:44:08.412Z",
   "comps": [
     {
       "id": "17",
@@ -408,31 +408,19 @@
       }
     },
     {
-      "id": "13",
-      "name": "爵士樂凱爾",
+      "id": "47",
+      "name": "姬亞娜重抽",
       "tier": "S",
-      "strategy": "4費營運",
+      "strategy": "2費重抽",
       "level": null,
       "difficulty": "",
       "traits": [
         {
-          "name": "搖滾樂",
-          "count": 3
+          "name": "叛徒",
+          "count": 4
         },
         {
-          "name": "爵士樂",
-          "count": 3
-        },
-        {
-          "name": "殺五社",
-          "count": 3
-        },
-        {
-          "name": "奧術大師",
-          "count": 2
-        },
-        {
-          "name": "主唱",
+          "name": "保鑣",
           "count": 2
         },
         {
@@ -440,52 +428,52 @@
           "count": 2
         },
         {
-          "name": "殺戮者",
-          "count": 2
+          "name": "心鋼之聲",
+          "count": 1
         }
       ],
       "units": [
         {
-          "id": "DA_Smeech19",
-          "name": "斯米奇",
+          "id": "DA_Qiyana19",
+          "name": "姬亞娜",
           "order": 1,
           "items": [
             {
-              "id": "DA_Bloodthirster",
-              "name": "嗜血者"
+              "id": "DA_EdgeOfNight",
+              "name": "夜色緣界"
             },
             {
-              "id": "DA_TitansResolve",
-              "name": "泰坦的決意"
+              "id": "DA_HandOfJustice",
+              "name": "正義手套"
             },
             {
-              "id": "DA_SteraksGage",
-              "name": "史特拉克手套"
+              "id": "DA_StrikersFlail",
+              "name": "打手連枷"
             }
           ]
         },
         {
-          "id": "DA_Kayle19",
-          "name": "凱爾",
+          "id": "DA_Evelynn19",
+          "name": "伊芙琳",
           "order": 2,
           "items": [
-            {
-              "id": "DA_GuinsoosRageblade",
-              "name": "鬼索的狂暴之刃"
-            },
             {
               "id": "DA_JeweledGauntlet",
               "name": "寶石手套"
             },
             {
-              "id": "DA_RabadonsDeathcap",
-              "name": "死亡之帽"
+              "id": "DA_EdgeOfNight",
+              "name": "夜色緣界"
+            },
+            {
+              "id": "DA_HandOfJustice",
+              "name": "正義手套"
             }
           ]
         },
         {
-          "id": "DA_Yorick19",
-          "name": "約瑞科",
+          "id": "DA_Gragas19",
+          "name": "古拉格斯",
           "order": 3,
           "items": [
             {
@@ -493,57 +481,47 @@
               "name": "石像鬼磐核"
             },
             {
-              "id": "DA_SpiritVisage",
-              "name": "振奮盔甲"
+              "id": "DA_Crownguard",
+              "name": "皇冠守衛"
             },
             {
-              "id": "DA_WarmogsArmor",
-              "name": "好戰者鎧甲"
+              "id": "DA_ProtectorsVow",
+              "name": "保衛者之誓"
             }
           ]
         },
         {
-          "id": "DA_Mel19",
-          "name": "梅爾",
+          "id": "DA_Aurora19",
+          "name": "歐羅拉",
           "order": null,
           "items": [
             {
               "id": "DA_Morellonomicon",
               "name": "黑魔禁書"
-            },
-            {
-              "id": "DA_VoidStaff",
-              "name": "虛空之杖"
             }
           ]
         },
         {
-          "id": "DA_Galio19",
-          "name": "加里歐",
+          "id": "DA_Graves19",
+          "name": "葛雷夫",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_Swain19",
-          "name": "斯溫",
+          "id": "DA_KSante19",
+          "name": "卡桑帝",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_Bard19",
-          "name": "巴德",
+          "id": "DA_Ekko19",
+          "name": "艾克",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_Camille19",
-          "name": "卡蜜兒",
-          "order": null,
-          "items": []
-        },
-        {
-          "id": "DA_Olaf19",
-          "name": "歐拉夫",
+          "id": "DA_Kennen19",
+          "name": "凱能",
           "order": null,
           "items": []
         }
@@ -556,11 +534,11 @@
         "games": null
       },
       "guide": {
-        "summary": "迅捷先鋒雙主力陣容",
-        "damageType": "AP",
-        "isReroll": false,
+        "summary": "簡單強力的2費AD重抽陣容",
+        "damageType": "Mixed",
+        "isReroll": true,
         "costFocus": [
-          4
+          2
         ],
         "boards": [
           {
@@ -568,389 +546,16 @@
             "label": "預設",
             "traits": [
               {
-                "name": "搖滾樂",
-                "count": 3,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/rock.svg"
-              },
-              {
-                "name": "爵士樂",
-                "count": 3,
-                "style": 3,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/jazz.svg"
-              },
-              {
-                "name": "殺五社",
-                "count": 3,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/pentakill.svg"
-              },
-              {
-                "name": "奧術大師",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/arcanist.svg"
-              },
-              {
-                "name": "主唱",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/frontman.svg"
-              },
-              {
-                "name": "重裝戰士",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/juggernaut.svg"
-              },
-              {
-                "name": "殺戮者",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/slayer.svg"
-              }
-            ],
-            "board": [
-              {
-                "id": "DA_Kayle19",
-                "name": "凱爾",
-                "cost": 4,
-                "row": 0,
-                "col": 6,
-                "stars": 2,
-                "items": [
-                  {
-                    "id": "DA_GuinsoosRageblade",
-                    "name": "鬼索的狂暴之刃",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GuinsoosRageblade.png"
-                  },
-                  {
-                    "id": "DA_JeweledGauntlet",
-                    "name": "寶石手套",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_JeweledGauntlet.png"
-                  },
-                  {
-                    "id": "DA_RabadonsDeathcap",
-                    "name": "死亡之帽",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_RabadonsDeathcap.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Galio19",
-                "name": "加里歐",
-                "cost": 3,
-                "row": 3,
-                "col": 1,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Yorick19",
-                "name": "約瑞科",
-                "cost": 4,
-                "row": 3,
-                "col": 4,
-                "stars": 2,
-                "items": [
-                  {
-                    "id": "DA_GargoyleStoneplate",
-                    "name": "石像鬼磐核",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GargoyleStoneplate.png"
-                  },
-                  {
-                    "id": "DA_SpiritVisage",
-                    "name": "振奮盔甲",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpiritVisage.png"
-                  },
-                  {
-                    "id": "DA_WarmogsArmor",
-                    "name": "好戰者鎧甲",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Smeech19",
-                "name": "斯米奇",
-                "cost": 7,
-                "row": 3,
-                "col": 3,
-                "stars": 2,
-                "items": [
-                  {
-                    "id": "DA_Bloodthirster",
-                    "name": "嗜血者",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Bloodthirster.png"
-                  },
-                  {
-                    "id": "DA_TitansResolve",
-                    "name": "泰坦的決意",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_TitansResolve.png"
-                  },
-                  {
-                    "id": "DA_SteraksGage",
-                    "name": "史特拉克手套",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SteraksGage.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Swain19",
-                "name": "斯溫",
-                "cost": 3,
-                "row": 3,
-                "col": 0,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Olaf19",
-                "name": "歐拉夫",
-                "cost": 1,
-                "row": 3,
-                "col": 2,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Bard19",
-                "name": "巴德",
-                "cost": 3,
-                "row": 0,
-                "col": 0,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Camille19",
-                "name": "卡蜜兒",
-                "cost": 2,
-                "row": 2,
-                "col": 4,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Mel19",
-                "name": "梅爾",
-                "cost": 4,
-                "row": 0,
-                "col": 3,
-                "stars": 2,
-                "items": [
-                  {
-                    "id": "DA_Morellonomicon",
-                    "name": "黑魔禁書",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Morellonomicon.png"
-                  },
-                  {
-                    "id": "DA_VoidStaff",
-                    "name": "虛空之杖",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_VoidStaff.png"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "id": "enn4z93z",
-            "label": "8等陣容",
-            "traits": [
-              {
-                "name": "搖滾樂",
-                "count": 3,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/rock.svg"
-              },
-              {
-                "name": "殺五社",
-                "count": 3,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/pentakill.svg"
-              },
-              {
-                "name": "奧術大師",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/arcanist.svg"
-              },
-              {
-                "name": "主唱",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/frontman.svg"
-              },
-              {
-                "name": "爵士樂",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/jazz.svg"
-              },
-              {
-                "name": "重裝戰士",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/juggernaut.svg"
-              },
-              {
-                "name": "迅捷先鋒",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/swiftstriker.svg"
-              }
-            ],
-            "board": [
-              {
-                "id": "DA_Kayle19",
-                "name": "凱爾",
-                "cost": 4,
-                "row": 0,
-                "col": 6,
-                "stars": 2,
-                "items": [
-                  {
-                    "id": "DA_GuinsoosRageblade",
-                    "name": "鬼索的狂暴之刃",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GuinsoosRageblade.png"
-                  },
-                  {
-                    "id": "DA_JeweledGauntlet",
-                    "name": "寶石手套",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_JeweledGauntlet.png"
-                  },
-                  {
-                    "id": "DA_RabadonsDeathcap",
-                    "name": "死亡之帽",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_RabadonsDeathcap.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Yorick19",
-                "name": "約瑞科",
-                "cost": 4,
-                "row": 3,
-                "col": 4,
-                "stars": 2,
-                "items": [
-                  {
-                    "id": "DA_GargoyleStoneplate",
-                    "name": "石像鬼磐核",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GargoyleStoneplate.png"
-                  },
-                  {
-                    "id": "DA_SpiritVisage",
-                    "name": "振奮盔甲",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpiritVisage.png"
-                  },
-                  {
-                    "id": "DA_WarmogsArmor",
-                    "name": "好戰者鎧甲",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Bard19",
-                "name": "巴德",
-                "cost": 3,
-                "row": 0,
-                "col": 0,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Camille19",
-                "name": "卡蜜兒",
-                "cost": 2,
-                "row": 2,
-                "col": 4,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Mel19",
-                "name": "梅爾",
-                "cost": 4,
-                "row": 0,
-                "col": 3,
-                "stars": 2,
-                "items": [
-                  {
-                    "id": "DA_Morellonomicon",
-                    "name": "黑魔禁書",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Morellonomicon.png"
-                  },
-                  {
-                    "id": "DA_VoidStaff",
-                    "name": "虛空之杖",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_VoidStaff.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Olaf19",
-                "name": "歐拉夫",
-                "cost": 1,
-                "row": 2,
-                "col": 2,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Galio19",
-                "name": "加里歐",
-                "cost": 3,
-                "row": 2,
-                "col": 1,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Swain19",
-                "name": "斯溫",
-                "cost": 3,
-                "row": 2,
-                "col": 3,
-                "stars": 2,
-                "items": []
-              }
-            ]
-          },
-          {
-            "id": "4ehbobmy",
-            "label": "4迅捷先鋒版本",
-            "traits": [
-              {
-                "name": "迅捷先鋒",
+                "name": "叛徒",
                 "count": 4,
                 "style": 3,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/swiftstriker.svg"
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/renegade.svg"
               },
               {
-                "name": "搖滾樂",
-                "count": 3,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/rock.svg"
-              },
-              {
-                "name": "爵士樂",
-                "count": 3,
-                "style": 3,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/jazz.svg"
-              },
-              {
-                "name": "殺五社",
-                "count": 3,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/pentakill.svg"
-              },
-              {
-                "name": "主唱",
+                "name": "保鑣",
                 "count": 2,
                 "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/frontman.svg"
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/bodyguard.svg"
               },
               {
                 "name": "重裝戰士",
@@ -959,45 +564,20 @@
                 "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/juggernaut.svg"
               },
               {
-                "name": "哥特",
+                "name": "心鋼之聲",
                 "count": 1,
-                "style": 6,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/goth.svg"
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/heartsteel.svg"
               }
             ],
             "board": [
               {
-                "id": "DA_Kayle19",
-                "name": "凱爾",
-                "cost": 4,
-                "row": 0,
-                "col": 6,
-                "stars": 2,
-                "items": [
-                  {
-                    "id": "DA_JeweledGauntlet",
-                    "name": "寶石手套",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_JeweledGauntlet.png"
-                  },
-                  {
-                    "id": "DA_RabadonsDeathcap",
-                    "name": "死亡之帽",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_RabadonsDeathcap.png"
-                  },
-                  {
-                    "id": "DA_RedBuff",
-                    "name": "紅Buff",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_RedBuff.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Yorick19",
-                "name": "約瑞科",
-                "cost": 4,
+                "id": "DA_Gragas19",
+                "name": "古拉格斯",
+                "cost": 2,
                 "row": 3,
-                "col": 4,
-                "stars": 2,
+                "col": 5,
+                "stars": 3,
                 "items": [
                   {
                     "id": "DA_GargoyleStoneplate",
@@ -1005,221 +585,537 @@
                     "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GargoyleStoneplate.png"
                   },
                   {
-                    "id": "DA_SpiritVisage",
-                    "name": "振奮盔甲",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpiritVisage.png"
+                    "id": "DA_Crownguard",
+                    "name": "皇冠守衛",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Crownguard.png"
                   },
                   {
-                    "id": "DA_WarmogsArmor",
-                    "name": "好戰者鎧甲",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
+                    "id": "DA_ProtectorsVow",
+                    "name": "保衛者之誓",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_ProtectorsVow.png"
                   }
                 ]
               },
               {
-                "id": "DA_Bard19",
-                "name": "巴德",
-                "cost": 3,
-                "row": 0,
-                "col": 0,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Galio19",
-                "name": "加里歐",
+                "id": "DA_KSante19",
+                "name": "卡桑帝",
                 "cost": 3,
                 "row": 3,
-                "col": 0,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Zeri19",
-                "name": "婕莉",
-                "cost": 5,
-                "row": 0,
                 "col": 4,
                 "stars": 2,
                 "items": []
               },
               {
-                "id": "DA_Locke19",
-                "name": "洛克",
-                "cost": 4,
+                "id": "DA_Qiyana19",
+                "name": "姬亞娜",
+                "cost": 2,
                 "row": 3,
-                "col": 1,
+                "col": 6,
+                "stars": 3,
+                "carry": true,
+                "items": [
+                  {
+                    "id": "DA_EdgeOfNight",
+                    "name": "夜色緣界",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_EdgeOfNight.png"
+                  },
+                  {
+                    "id": "DA_HandOfJustice",
+                    "name": "正義手套",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJustice.png"
+                  },
+                  {
+                    "id": "DA_StrikersFlail",
+                    "name": "打手連枷",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_StrikersFlail.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Aurora19",
+                "name": "歐羅拉",
+                "cost": 4,
+                "row": 0,
+                "col": 6,
+                "stars": 2,
+                "items": [
+                  {
+                    "id": "DA_Morellonomicon",
+                    "name": "黑魔禁書",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Morellonomicon.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Graves19",
+                "name": "葛雷夫",
+                "cost": 4,
+                "row": 2,
+                "col": 6,
                 "stars": 2,
                 "items": []
               },
               {
-                "id": "DA_Olaf19",
-                "name": "歐拉夫",
+                "id": "DA_Evelynn19",
+                "name": "伊芙琳",
+                "cost": 3,
+                "row": 1,
+                "col": 6,
+                "stars": 3,
+                "items": [
+                  {
+                    "id": "DA_JeweledGauntlet",
+                    "name": "寶石手套",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_JeweledGauntlet.png"
+                  },
+                  {
+                    "id": "DA_EdgeOfNight",
+                    "name": "夜色緣界",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_EdgeOfNight.png"
+                  },
+                  {
+                    "id": "DA_HandOfJustice",
+                    "name": "正義手套",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJustice.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Kennen19",
+                "name": "凱能",
                 "cost": 1,
+                "row": 3,
+                "col": 3,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Ekko19",
+                "name": "艾克",
+                "cost": 3,
+                "row": 3,
+                "col": 2,
+                "stars": 2,
+                "items": []
+              }
+            ]
+          },
+          {
+            "id": "hqlo3wdg",
+            "label": "煞蜜拉版本",
+            "traits": [
+              {
+                "name": "保鑣",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/bodyguard.svg"
+              },
+              {
+                "name": "IllBeats",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/illbeats.svg"
+              },
+              {
+                "name": "重裝戰士",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/juggernaut.svg"
+              },
+              {
+                "name": "叛徒",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/renegade.svg"
+              },
+              {
+                "name": "炫技射手",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/trickshot.svg"
+              },
+              {
+                "name": "古典樂",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/classical.svg"
+              }
+            ],
+            "board": [
+              {
+                "id": "DA_Samira19",
+                "name": "煞蜜拉",
+                "cost": 2,
+                "row": 0,
+                "col": 0,
+                "stars": 3,
+                "items": [
+                  {
+                    "id": "DA_InfinityEdge",
+                    "name": "無盡之刃",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
+                  },
+                  {
+                    "id": "DA_LastWhisper",
+                    "name": "最後耳語",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_LastWhisper.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Nasus19",
+                "name": "納瑟斯",
+                "cost": 2,
+                "row": 3,
+                "col": 3,
+                "stars": 3,
+                "items": [
+                  {
+                    "id": "DA_GargoyleStoneplate",
+                    "name": "石像鬼磐核",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GargoyleStoneplate.png"
+                  },
+                  {
+                    "id": "DA_WarmogsArmor",
+                    "name": "好戰者鎧甲",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
+                  },
+                  {
+                    "id": "DA_SpiritVisage",
+                    "name": "振奮盔甲",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpiritVisage.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Qiyana19",
+                "name": "姬亞娜",
+                "cost": 2,
+                "row": 1,
+                "col": 0,
+                "stars": 3,
+                "carry": true,
+                "items": [
+                  {
+                    "id": "DA_EdgeOfNight",
+                    "name": "夜色緣界",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_EdgeOfNight.png"
+                  },
+                  {
+                    "id": "DA_HandOfJustice",
+                    "name": "正義手套",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJustice.png"
+                  },
+                  {
+                    "id": "DA_StrikersFlail",
+                    "name": "打手連枷",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_StrikersFlail.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Ekko19",
+                "name": "艾克",
+                "cost": 3,
+                "row": 2,
+                "col": 2,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Kennen19",
+                "name": "凱能",
+                "cost": 1,
+                "row": 2,
+                "col": 3,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Braum19",
+                "name": "布郎姆",
+                "cost": 3,
+                "row": 1,
+                "col": 2,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Draven19",
+                "name": "達瑞文",
+                "cost": 3,
+                "row": 0,
+                "col": 1,
+                "stars": 2,
+                "items": []
+              }
+            ]
+          },
+          {
+            "id": "k7lbwxri",
+            "label": "鏡像站位",
+            "traits": [
+              {
+                "name": "叛徒",
+                "count": 4,
+                "style": 3,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/renegade.svg"
+              },
+              {
+                "name": "保鑣",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/bodyguard.svg"
+              },
+              {
+                "name": "重裝戰士",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/juggernaut.svg"
+              },
+              {
+                "name": "心鋼之聲",
+                "count": 1,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/heartsteel.svg"
+              }
+            ],
+            "board": [
+              {
+                "id": "DA_Gragas19",
+                "name": "古拉格斯",
+                "cost": 2,
+                "row": 3,
+                "col": 1,
+                "stars": 3,
+                "items": [
+                  {
+                    "id": "DA_GargoyleStoneplate",
+                    "name": "石像鬼磐核",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GargoyleStoneplate.png"
+                  },
+                  {
+                    "id": "DA_Crownguard",
+                    "name": "皇冠守衛",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Crownguard.png"
+                  },
+                  {
+                    "id": "DA_ProtectorsVow",
+                    "name": "保衛者之誓",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_ProtectorsVow.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Qiyana19",
+                "name": "姬亞娜",
+                "cost": 2,
+                "row": 3,
+                "col": 0,
+                "stars": 3,
+                "carry": true,
+                "items": [
+                  {
+                    "id": "DA_EdgeOfNight",
+                    "name": "夜色緣界",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_EdgeOfNight.png"
+                  },
+                  {
+                    "id": "DA_HandOfJustice",
+                    "name": "正義手套",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJustice.png"
+                  },
+                  {
+                    "id": "DA_StrikersFlail",
+                    "name": "打手連枷",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_StrikersFlail.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Aurora19",
+                "name": "歐羅拉",
+                "cost": 4,
+                "row": 0,
+                "col": 0,
+                "stars": 2,
+                "items": [
+                  {
+                    "id": "DA_Morellonomicon",
+                    "name": "黑魔禁書",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Morellonomicon.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_KSante19",
+                "name": "卡桑帝",
+                "cost": 3,
                 "row": 3,
                 "col": 2,
                 "stars": 2,
                 "items": []
               },
               {
-                "id": "DA_Swain19",
-                "name": "斯溫",
-                "cost": 3,
-                "row": 3,
-                "col": 3,
+                "id": "DA_Graves19",
+                "name": "葛雷夫",
+                "cost": 4,
+                "row": 1,
+                "col": 1,
                 "stars": 2,
                 "items": []
               },
               {
-                "id": "DA_Smeech19",
-                "name": "斯米奇",
-                "cost": 7,
-                "row": 0,
-                "col": 3,
+                "id": "DA_Kennen19",
+                "name": "凱能",
+                "cost": 1,
+                "row": 3,
+                "col": 4,
                 "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Ekko19",
+                "name": "艾克",
+                "cost": 3,
+                "row": 3,
+                "col": 5,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Evelynn19",
+                "name": "伊芙琳",
+                "cost": 3,
+                "row": 3,
+                "col": 3,
+                "stars": 3,
                 "items": [
                   {
-                    "id": "DA_Bloodthirster",
-                    "name": "嗜血者",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Bloodthirster.png"
+                    "id": "DA_JeweledGauntlet",
+                    "name": "寶石手套",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_JeweledGauntlet.png"
                   },
                   {
-                    "id": "DA_TitansResolve",
-                    "name": "泰坦的決意",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_TitansResolve.png"
+                    "id": "DA_EdgeOfNight",
+                    "name": "夜色緣界",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_EdgeOfNight.png"
                   },
                   {
-                    "id": "DA_SteraksGage",
-                    "name": "史特拉克手套",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SteraksGage.png"
+                    "id": "DA_HandOfJustice",
+                    "name": "正義手套",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJustice.png"
                   }
                 ]
               }
             ]
           }
         ],
-        "augmentGuide": "",
+        "augmentGuide": "準備姬亞娜與煞蜜拉的裝備。",
         "augmentPriority": [
-          "金幣",
           "裝備",
+          "金幣",
           "戰鬥"
         ],
         "augments": [
           {
-            "key": "S19_BranchingOut",
-            "name": "斜槓英雄",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/branching-out.jpg",
+            "key": "S19_ComponentQuestSword",
+            "name": "殺出血路",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/carvea-path.jpg",
             "rarity": 1,
             "tierIndex": 0
           },
           {
-            "key": "S19_FutureFocused",
-            "name": "著眼未來",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/future-focused.jpg",
+            "key": "S19_Swordsmith",
+            "name": "劍匠",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg",
             "rarity": 1,
             "tierIndex": 0
           },
           {
-            "key": "S19_SpeedyDoubleKill",
-            "name": "疾速雙殺",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/speedy-double-kill.jpg",
+            "key": "S19_portableforge2.tft_set6",
+            "name": "攜帶型打鐵舖",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/portable-forge.jpg",
             "rarity": 2,
             "tierIndex": 1
           },
           {
-            "key": "S19_ForgeRod",
-            "name": "杖匠II",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/staffsmith-ii.jpg",
+            "key": "S19_AllThatShimmers",
+            "name": "鱗光四射",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/all-that-shimmers.jpg",
             "rarity": 2,
             "tierIndex": 1
           },
           {
-            "key": "S19_LearningFromExperience2",
-            "name": "耐心學習",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/learning-from-experience2.jpg",
-            "rarity": 2,
-            "tierIndex": 1
-          },
-          {
-            "key": "S19_MoneyHungryPlus",
-            "name": "貪財+",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/money-hungry-plus.jpg",
-            "rarity": 2,
-            "tierIndex": 1
-          },
-          {
-            "key": "S19_DeathbyaThousandCuts",
-            "name": "千刀萬剮",
+            "key": "S19_HighRolling",
+            "name": "豪賭一把",
             "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg",
             "rarity": 2,
             "tierIndex": 1
           },
           {
-            "key": "S19_BirthdayPresent",
-            "name": "生日禮物",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/birthday-presents.jpg",
+            "key": "S19_DeadlierBlades",
+            "name": "更致命之刃",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/deadlier-blades.jpg",
             "rarity": 3,
             "tierIndex": 2
           },
           {
-            "key": "S19_TacticiansKitchen",
-            "name": "棋手廚房",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/tacticians-kitchen.jpg",
+            "key": "S19_SwordOverflow",
+            "name": "刀劍湧流",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/sword-overflow.jpg",
             "rarity": 3,
             "tierIndex": 2
           },
           {
-            "key": "S19_TraitTree",
-            "name": "特性神木",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/the-trait-tree.jpg",
+            "key": "S19_BaronsLair",
+            "name": "巴龍巢穴",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/barons-lair.jpg",
+            "rarity": 3,
+            "tierIndex": 2
+          },
+          {
+            "key": "S19_BuriedTreasures3",
+            "name": "地底寶藏III",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/buried-treasures3.jpg",
             "rarity": 3,
             "tierIndex": 2
           }
         ],
         "coreItems": [
           {
-            "key": "TFT_Item_GuinsoosRageblade",
-            "name": "鬼索的狂暴之刃",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GuinsoosRageblade.png"
+            "key": "TFT_Item_UnstableConcoction",
+            "name": "正義手套",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJustice.png"
           },
           {
-            "key": "TFT_Item_JeweledGauntlet",
-            "name": "寶石手套",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_JeweledGauntlet.png"
+            "key": "TFT_Item_GuardianAngel",
+            "name": "夜色緣界",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_EdgeOfNight.png"
           },
           {
-            "key": "TFT_Item_PowerGauntlet",
-            "name": "打手連枷",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_StrikersFlail.png"
+            "key": "TFT_Item_Deathblade",
+            "name": "死神之刃",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Deathblade.png"
           },
           {
-            "key": "TFT_Item_Crownguard",
-            "name": "皇冠守衛",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Crownguard.png"
+            "key": "TFT_Item_SpectralGauntlet",
+            "name": "均等法衣",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Evenshroud.png"
           },
           {
-            "key": "TFT_Item_Morellonomicon",
-            "name": "黑魔禁書",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Morellonomicon.png"
+            "key": "TFT_Item_RedBuff",
+            "name": "日炎斗篷",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SunfireCape.png"
           }
         ],
         "itemRows": {
           "components": [
             {
               "type": "item",
-              "key": "TFT_Item_NeedlesslyLargeRod",
-              "name": "巨型魔棒",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_NeedlesslyLargeRod.png"
-            },
-            {
-              "type": "op",
-              "value": ">"
-            },
-            {
-              "type": "item",
-              "key": "TFT_Item_GiantsBelt",
-              "name": "巨人腰帶",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_GiantsBelt.png"
+              "key": "TFT_Item_BFSword",
+              "name": "暴風之劍",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_BFSword.png"
             },
             {
               "type": "op",
@@ -1230,34 +1126,62 @@
               "key": "TFT_Item_SparringGloves",
               "name": "格鬥手套",
               "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_SparringGloves.png"
+            },
+            {
+              "type": "op",
+              "value": ">"
+            },
+            {
+              "type": "item",
+              "key": "TFT_Item_RecurveBow",
+              "name": "反曲弓",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_RecurveBow.png"
             }
           ],
           "artifacts": [
             {
               "type": "item",
-              "key": "ornn-statikk-shiv",
-              "name": "史提克彈簧刀",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_StatikkShiv.png"
+              "key": "ornn-the-collector",
+              "name": "金幣蒐集者",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_GoldCollector.png"
+            },
+            {
+              "type": "op",
+              "value": ">"
+            },
+            {
+              "type": "item",
+              "key": "ornn-trinity-force",
+              "name": "無盡之力",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_InfinityForce.png"
+            },
+            {
+              "type": "op",
+              "value": ">"
+            },
+            {
+              "type": "item",
+              "key": "ornn-fishbones",
+              "name": "惡鯊火箭",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_Fishbones.png"
             }
           ],
           "emblems": [],
-          "radiant": []
+          "radiant": [
+            {
+              "type": "item",
+              "key": "radiant-handof-justice",
+              "name": "聖光正義手套",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJusticeRadiant.png"
+            }
+          ]
         },
         "unlockChampions": [
           {
-            "id": "DA_Kayle19",
-            "name": "凱爾",
+            "id": "DA_Evelynn19",
+            "name": "伊芙琳",
             "conditions": [
-              "解鎖等級：7",
-              "4名不同的殺五社或迅捷先鋒英雄。"
-            ]
-          },
-          {
-            "id": "DA_Smeech19",
-            "name": "斯米奇",
-            "conditions": [
-              "解鎖等級：9",
-              "啟動9項以上非唯一特性。"
+              "3名不同的K/DA或叛徒英雄。"
             ]
           }
         ]
@@ -2184,19 +2108,31 @@
       }
     },
     {
-      "id": "47",
-      "name": "姬亞娜重抽",
+      "id": "13",
+      "name": "爵士樂凱爾",
       "tier": "S",
-      "strategy": "2費重抽",
+      "strategy": "4費營運",
       "level": null,
       "difficulty": "",
       "traits": [
         {
-          "name": "叛徒",
-          "count": 4
+          "name": "搖滾樂",
+          "count": 3
         },
         {
-          "name": "保鑣",
+          "name": "爵士樂",
+          "count": 3
+        },
+        {
+          "name": "殺五社",
+          "count": 3
+        },
+        {
+          "name": "奧術大師",
+          "count": 2
+        },
+        {
+          "name": "主唱",
           "count": 2
         },
         {
@@ -2204,52 +2140,52 @@
           "count": 2
         },
         {
-          "name": "心鋼之聲",
-          "count": 1
+          "name": "殺戮者",
+          "count": 2
         }
       ],
       "units": [
         {
-          "id": "DA_Qiyana19",
-          "name": "姬亞娜",
+          "id": "DA_Smeech19",
+          "name": "斯米奇",
           "order": 1,
           "items": [
             {
-              "id": "DA_EdgeOfNight",
-              "name": "夜色緣界"
+              "id": "DA_Bloodthirster",
+              "name": "嗜血者"
             },
             {
-              "id": "DA_HandOfJustice",
-              "name": "正義手套"
+              "id": "DA_TitansResolve",
+              "name": "泰坦的決意"
             },
             {
-              "id": "DA_StrikersFlail",
-              "name": "打手連枷"
+              "id": "DA_SteraksGage",
+              "name": "史特拉克手套"
             }
           ]
         },
         {
-          "id": "DA_Evelynn19",
-          "name": "伊芙琳",
+          "id": "DA_Kayle19",
+          "name": "凱爾",
           "order": 2,
           "items": [
+            {
+              "id": "DA_GuinsoosRageblade",
+              "name": "鬼索的狂暴之刃"
+            },
             {
               "id": "DA_JeweledGauntlet",
               "name": "寶石手套"
             },
             {
-              "id": "DA_EdgeOfNight",
-              "name": "夜色緣界"
-            },
-            {
-              "id": "DA_HandOfJustice",
-              "name": "正義手套"
+              "id": "DA_RabadonsDeathcap",
+              "name": "死亡之帽"
             }
           ]
         },
         {
-          "id": "DA_Gragas19",
-          "name": "古拉格斯",
+          "id": "DA_Yorick19",
+          "name": "約瑞科",
           "order": 3,
           "items": [
             {
@@ -2257,47 +2193,57 @@
               "name": "石像鬼磐核"
             },
             {
-              "id": "DA_Crownguard",
-              "name": "皇冠守衛"
+              "id": "DA_SpiritVisage",
+              "name": "振奮盔甲"
             },
             {
-              "id": "DA_ProtectorsVow",
-              "name": "保衛者之誓"
+              "id": "DA_WarmogsArmor",
+              "name": "好戰者鎧甲"
             }
           ]
         },
         {
-          "id": "DA_Aurora19",
-          "name": "歐羅拉",
+          "id": "DA_Mel19",
+          "name": "梅爾",
           "order": null,
           "items": [
             {
               "id": "DA_Morellonomicon",
               "name": "黑魔禁書"
+            },
+            {
+              "id": "DA_VoidStaff",
+              "name": "虛空之杖"
             }
           ]
         },
         {
-          "id": "DA_Graves19",
-          "name": "葛雷夫",
+          "id": "DA_Galio19",
+          "name": "加里歐",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_KSante19",
-          "name": "卡桑帝",
+          "id": "DA_Swain19",
+          "name": "斯溫",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_Ekko19",
-          "name": "艾克",
+          "id": "DA_Bard19",
+          "name": "巴德",
           "order": null,
           "items": []
         },
         {
-          "id": "DA_Kennen19",
-          "name": "凱能",
+          "id": "DA_Camille19",
+          "name": "卡蜜兒",
+          "order": null,
+          "items": []
+        },
+        {
+          "id": "DA_Olaf19",
+          "name": "歐拉夫",
           "order": null,
           "items": []
         }
@@ -2310,11 +2256,11 @@
         "games": null
       },
       "guide": {
-        "summary": "簡單強力的2費AD重抽陣容",
-        "damageType": "Mixed",
-        "isReroll": true,
+        "summary": "迅捷先鋒雙主力陣容",
+        "damageType": "AP",
+        "isReroll": false,
         "costFocus": [
-          2
+          4
         ],
         "boards": [
           {
@@ -2322,16 +2268,34 @@
             "label": "預設",
             "traits": [
               {
-                "name": "叛徒",
-                "count": 4,
-                "style": 3,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/renegade.svg"
+                "name": "搖滾樂",
+                "count": 3,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/rock.svg"
               },
               {
-                "name": "保鑣",
+                "name": "爵士樂",
+                "count": 3,
+                "style": 3,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/jazz.svg"
+              },
+              {
+                "name": "殺五社",
+                "count": 3,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/pentakill.svg"
+              },
+              {
+                "name": "奧術大師",
                 "count": 2,
                 "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/bodyguard.svg"
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/arcanist.svg"
+              },
+              {
+                "name": "主唱",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/frontman.svg"
               },
               {
                 "name": "重裝戰士",
@@ -2340,308 +2304,342 @@
                 "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/juggernaut.svg"
               },
               {
-                "name": "心鋼之聲",
-                "count": 1,
+                "name": "殺戮者",
+                "count": 2,
                 "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/heartsteel.svg"
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/slayer.svg"
               }
             ],
             "board": [
               {
-                "id": "DA_Gragas19",
-                "name": "古拉格斯",
-                "cost": 2,
-                "row": 3,
-                "col": 5,
-                "stars": 3,
-                "items": [
-                  {
-                    "id": "DA_GargoyleStoneplate",
-                    "name": "石像鬼磐核",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GargoyleStoneplate.png"
-                  },
-                  {
-                    "id": "DA_Crownguard",
-                    "name": "皇冠守衛",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Crownguard.png"
-                  },
-                  {
-                    "id": "DA_ProtectorsVow",
-                    "name": "保衛者之誓",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_ProtectorsVow.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_KSante19",
-                "name": "卡桑帝",
-                "cost": 3,
-                "row": 3,
-                "col": 4,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Qiyana19",
-                "name": "姬亞娜",
-                "cost": 2,
-                "row": 3,
-                "col": 6,
-                "stars": 3,
-                "carry": true,
-                "items": [
-                  {
-                    "id": "DA_EdgeOfNight",
-                    "name": "夜色緣界",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_EdgeOfNight.png"
-                  },
-                  {
-                    "id": "DA_HandOfJustice",
-                    "name": "正義手套",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJustice.png"
-                  },
-                  {
-                    "id": "DA_StrikersFlail",
-                    "name": "打手連枷",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_StrikersFlail.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Aurora19",
-                "name": "歐羅拉",
+                "id": "DA_Kayle19",
+                "name": "凱爾",
                 "cost": 4,
                 "row": 0,
                 "col": 6,
                 "stars": 2,
                 "items": [
                   {
-                    "id": "DA_Morellonomicon",
-                    "name": "黑魔禁書",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Morellonomicon.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Graves19",
-                "name": "葛雷夫",
-                "cost": 4,
-                "row": 2,
-                "col": 6,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Evelynn19",
-                "name": "伊芙琳",
-                "cost": 3,
-                "row": 1,
-                "col": 6,
-                "stars": 3,
-                "items": [
+                    "id": "DA_GuinsoosRageblade",
+                    "name": "鬼索的狂暴之刃",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GuinsoosRageblade.png"
+                  },
                   {
                     "id": "DA_JeweledGauntlet",
                     "name": "寶石手套",
                     "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_JeweledGauntlet.png"
                   },
                   {
-                    "id": "DA_EdgeOfNight",
-                    "name": "夜色緣界",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_EdgeOfNight.png"
-                  },
-                  {
-                    "id": "DA_HandOfJustice",
-                    "name": "正義手套",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJustice.png"
+                    "id": "DA_RabadonsDeathcap",
+                    "name": "死亡之帽",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_RabadonsDeathcap.png"
                   }
                 ]
               },
               {
-                "id": "DA_Kennen19",
-                "name": "凱能",
-                "cost": 1,
-                "row": 3,
-                "col": 3,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Ekko19",
-                "name": "艾克",
+                "id": "DA_Galio19",
+                "name": "加里歐",
                 "cost": 3,
                 "row": 3,
-                "col": 2,
+                "col": 1,
                 "stars": 2,
                 "items": []
-              }
-            ]
-          },
-          {
-            "id": "hqlo3wdg",
-            "label": "煞蜜拉版本",
-            "traits": [
-              {
-                "name": "保鑣",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/bodyguard.svg"
               },
               {
-                "name": "IllBeats",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/illbeats.svg"
-              },
-              {
-                "name": "重裝戰士",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/juggernaut.svg"
-              },
-              {
-                "name": "叛徒",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/renegade.svg"
-              },
-              {
-                "name": "炫技射手",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/trickshot.svg"
-              },
-              {
-                "name": "古典樂",
-                "count": 2,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/classical.svg"
-              }
-            ],
-            "board": [
-              {
-                "id": "DA_Samira19",
-                "name": "煞蜜拉",
-                "cost": 2,
-                "row": 0,
-                "col": 0,
-                "stars": 3,
-                "items": [
-                  {
-                    "id": "DA_InfinityEdge",
-                    "name": "無盡之刃",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
-                  },
-                  {
-                    "id": "DA_LastWhisper",
-                    "name": "最後耳語",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_LastWhisper.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Nasus19",
-                "name": "納瑟斯",
-                "cost": 2,
+                "id": "DA_Yorick19",
+                "name": "約瑞科",
+                "cost": 4,
                 "row": 3,
-                "col": 3,
-                "stars": 3,
+                "col": 4,
+                "stars": 2,
                 "items": [
                   {
                     "id": "DA_GargoyleStoneplate",
                     "name": "石像鬼磐核",
                     "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GargoyleStoneplate.png"
-                  },
-                  {
-                    "id": "DA_WarmogsArmor",
-                    "name": "好戰者鎧甲",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
                   },
                   {
                     "id": "DA_SpiritVisage",
                     "name": "振奮盔甲",
                     "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpiritVisage.png"
+                  },
+                  {
+                    "id": "DA_WarmogsArmor",
+                    "name": "好戰者鎧甲",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
                   }
                 ]
               },
               {
-                "id": "DA_Qiyana19",
-                "name": "姬亞娜",
-                "cost": 2,
-                "row": 1,
-                "col": 0,
-                "stars": 3,
-                "carry": true,
-                "items": [
-                  {
-                    "id": "DA_EdgeOfNight",
-                    "name": "夜色緣界",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_EdgeOfNight.png"
-                  },
-                  {
-                    "id": "DA_HandOfJustice",
-                    "name": "正義手套",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJustice.png"
-                  },
-                  {
-                    "id": "DA_StrikersFlail",
-                    "name": "打手連枷",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_StrikersFlail.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Ekko19",
-                "name": "艾克",
-                "cost": 3,
-                "row": 2,
-                "col": 2,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Kennen19",
-                "name": "凱能",
-                "cost": 1,
-                "row": 2,
+                "id": "DA_Smeech19",
+                "name": "斯米奇",
+                "cost": 7,
+                "row": 3,
                 "col": 3,
                 "stars": 2,
+                "items": [
+                  {
+                    "id": "DA_Bloodthirster",
+                    "name": "嗜血者",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Bloodthirster.png"
+                  },
+                  {
+                    "id": "DA_TitansResolve",
+                    "name": "泰坦的決意",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_TitansResolve.png"
+                  },
+                  {
+                    "id": "DA_SteraksGage",
+                    "name": "史特拉克手套",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SteraksGage.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Swain19",
+                "name": "斯溫",
+                "cost": 3,
+                "row": 3,
+                "col": 0,
+                "stars": 2,
                 "items": []
               },
               {
-                "id": "DA_Braum19",
-                "name": "布郎姆",
-                "cost": 3,
-                "row": 1,
+                "id": "DA_Olaf19",
+                "name": "歐拉夫",
+                "cost": 1,
+                "row": 3,
                 "col": 2,
                 "stars": 2,
                 "items": []
               },
               {
-                "id": "DA_Draven19",
-                "name": "達瑞文",
+                "id": "DA_Bard19",
+                "name": "巴德",
                 "cost": 3,
                 "row": 0,
+                "col": 0,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Camille19",
+                "name": "卡蜜兒",
+                "cost": 2,
+                "row": 2,
+                "col": 4,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Mel19",
+                "name": "梅爾",
+                "cost": 4,
+                "row": 0,
+                "col": 3,
+                "stars": 2,
+                "items": [
+                  {
+                    "id": "DA_Morellonomicon",
+                    "name": "黑魔禁書",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Morellonomicon.png"
+                  },
+                  {
+                    "id": "DA_VoidStaff",
+                    "name": "虛空之杖",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_VoidStaff.png"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "enn4z93z",
+            "label": "8等4迅捷先鋒版本",
+            "traits": [
+              {
+                "name": "迅捷先鋒",
+                "count": 4,
+                "style": 3,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/swiftstriker.svg"
+              },
+              {
+                "name": "搖滾樂",
+                "count": 3,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/rock.svg"
+              },
+              {
+                "name": "殺五社",
+                "count": 3,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/pentakill.svg"
+              },
+              {
+                "name": "奧術大師",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/arcanist.svg"
+              },
+              {
+                "name": "主唱",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/frontman.svg"
+              },
+              {
+                "name": "爵士樂",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/jazz.svg"
+              },
+              {
+                "name": "重裝戰士",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/juggernaut.svg"
+              }
+            ],
+            "board": [
+              {
+                "id": "DA_Kayle19",
+                "name": "凱爾",
+                "cost": 4,
+                "row": 0,
+                "col": 6,
+                "stars": 2,
+                "items": [
+                  {
+                    "id": "DA_GuinsoosRageblade",
+                    "name": "鬼索的狂暴之刃",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GuinsoosRageblade.png"
+                  },
+                  {
+                    "id": "DA_JeweledGauntlet",
+                    "name": "寶石手套",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_JeweledGauntlet.png"
+                  },
+                  {
+                    "id": "DA_RabadonsDeathcap",
+                    "name": "死亡之帽",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_RabadonsDeathcap.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Yorick19",
+                "name": "約瑞科",
+                "cost": 4,
+                "row": 3,
+                "col": 4,
+                "stars": 2,
+                "items": [
+                  {
+                    "id": "DA_GargoyleStoneplate",
+                    "name": "石像鬼磐核",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GargoyleStoneplate.png"
+                  },
+                  {
+                    "id": "DA_SpiritVisage",
+                    "name": "振奮盔甲",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpiritVisage.png"
+                  },
+                  {
+                    "id": "DA_WarmogsArmor",
+                    "name": "好戰者鎧甲",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Bard19",
+                "name": "巴德",
+                "cost": 3,
+                "row": 0,
+                "col": 0,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Olaf19",
+                "name": "歐拉夫",
+                "cost": 1,
+                "row": 3,
+                "col": 2,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Swain19",
+                "name": "斯溫",
+                "cost": 3,
+                "row": 3,
+                "col": 0,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Galio19",
+                "name": "加里歐",
+                "cost": 3,
+                "row": 3,
                 "col": 1,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Locke19",
+                "name": "洛克",
+                "cost": 4,
+                "row": 2,
+                "col": 4,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Ziggs19",
+                "name": "希格斯",
+                "cost": 1,
+                "row": 0,
+                "col": 3,
                 "stars": 2,
                 "items": []
               }
             ]
           },
           {
-            "id": "k7lbwxri",
-            "label": "鏡像站位",
+            "id": "4ehbobmy",
+            "label": "4迅捷先鋒版本",
             "traits": [
               {
-                "name": "叛徒",
+                "name": "迅捷先鋒",
                 "count": 4,
                 "style": 3,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/renegade.svg"
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/swiftstriker.svg"
               },
               {
-                "name": "保鑣",
+                "name": "搖滾樂",
+                "count": 3,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/rock.svg"
+              },
+              {
+                "name": "爵士樂",
+                "count": 3,
+                "style": 3,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/jazz.svg"
+              },
+              {
+                "name": "殺五社",
+                "count": 3,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/pentakill.svg"
+              },
+              {
+                "name": "主唱",
                 "count": 2,
                 "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/bodyguard.svg"
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/frontman.svg"
               },
               {
                 "name": "重裝戰士",
@@ -2650,122 +2648,20 @@
                 "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/juggernaut.svg"
               },
               {
-                "name": "心鋼之聲",
+                "name": "哥特",
                 "count": 1,
-                "style": 1,
-                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/heartsteel.svg"
+                "style": 6,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/goth.svg"
               }
             ],
             "board": [
               {
-                "id": "DA_Gragas19",
-                "name": "古拉格斯",
-                "cost": 2,
-                "row": 3,
-                "col": 1,
-                "stars": 3,
-                "items": [
-                  {
-                    "id": "DA_GargoyleStoneplate",
-                    "name": "石像鬼磐核",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GargoyleStoneplate.png"
-                  },
-                  {
-                    "id": "DA_Crownguard",
-                    "name": "皇冠守衛",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Crownguard.png"
-                  },
-                  {
-                    "id": "DA_ProtectorsVow",
-                    "name": "保衛者之誓",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_ProtectorsVow.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Qiyana19",
-                "name": "姬亞娜",
-                "cost": 2,
-                "row": 3,
-                "col": 0,
-                "stars": 3,
-                "carry": true,
-                "items": [
-                  {
-                    "id": "DA_EdgeOfNight",
-                    "name": "夜色緣界",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_EdgeOfNight.png"
-                  },
-                  {
-                    "id": "DA_HandOfJustice",
-                    "name": "正義手套",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJustice.png"
-                  },
-                  {
-                    "id": "DA_StrikersFlail",
-                    "name": "打手連枷",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_StrikersFlail.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_Aurora19",
-                "name": "歐羅拉",
+                "id": "DA_Kayle19",
+                "name": "凱爾",
                 "cost": 4,
                 "row": 0,
-                "col": 0,
+                "col": 6,
                 "stars": 2,
-                "items": [
-                  {
-                    "id": "DA_Morellonomicon",
-                    "name": "黑魔禁書",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Morellonomicon.png"
-                  }
-                ]
-              },
-              {
-                "id": "DA_KSante19",
-                "name": "卡桑帝",
-                "cost": 3,
-                "row": 3,
-                "col": 2,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Graves19",
-                "name": "葛雷夫",
-                "cost": 4,
-                "row": 1,
-                "col": 1,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Kennen19",
-                "name": "凱能",
-                "cost": 1,
-                "row": 3,
-                "col": 4,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Ekko19",
-                "name": "艾克",
-                "cost": 3,
-                "row": 3,
-                "col": 5,
-                "stars": 2,
-                "items": []
-              },
-              {
-                "id": "DA_Evelynn19",
-                "name": "伊芙琳",
-                "cost": 3,
-                "row": 3,
-                "col": 3,
-                "stars": 3,
                 "items": [
                   {
                     "id": "DA_JeweledGauntlet",
@@ -2773,125 +2669,246 @@
                     "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_JeweledGauntlet.png"
                   },
                   {
-                    "id": "DA_EdgeOfNight",
-                    "name": "夜色緣界",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_EdgeOfNight.png"
+                    "id": "DA_RabadonsDeathcap",
+                    "name": "死亡之帽",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_RabadonsDeathcap.png"
                   },
                   {
-                    "id": "DA_HandOfJustice",
-                    "name": "正義手套",
-                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJustice.png"
+                    "id": "DA_RedBuff",
+                    "name": "紅Buff",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_RedBuff.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Yorick19",
+                "name": "約瑞科",
+                "cost": 4,
+                "row": 3,
+                "col": 4,
+                "stars": 2,
+                "items": [
+                  {
+                    "id": "DA_GargoyleStoneplate",
+                    "name": "石像鬼磐核",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GargoyleStoneplate.png"
+                  },
+                  {
+                    "id": "DA_SpiritVisage",
+                    "name": "振奮盔甲",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpiritVisage.png"
+                  },
+                  {
+                    "id": "DA_WarmogsArmor",
+                    "name": "好戰者鎧甲",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Bard19",
+                "name": "巴德",
+                "cost": 3,
+                "row": 0,
+                "col": 0,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Galio19",
+                "name": "加里歐",
+                "cost": 3,
+                "row": 3,
+                "col": 0,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Zeri19",
+                "name": "婕莉",
+                "cost": 5,
+                "row": 0,
+                "col": 4,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Locke19",
+                "name": "洛克",
+                "cost": 4,
+                "row": 3,
+                "col": 1,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Olaf19",
+                "name": "歐拉夫",
+                "cost": 1,
+                "row": 3,
+                "col": 2,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Swain19",
+                "name": "斯溫",
+                "cost": 3,
+                "row": 3,
+                "col": 3,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Smeech19",
+                "name": "斯米奇",
+                "cost": 7,
+                "row": 0,
+                "col": 3,
+                "stars": 2,
+                "items": [
+                  {
+                    "id": "DA_Bloodthirster",
+                    "name": "嗜血者",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Bloodthirster.png"
+                  },
+                  {
+                    "id": "DA_TitansResolve",
+                    "name": "泰坦的決意",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_TitansResolve.png"
+                  },
+                  {
+                    "id": "DA_SteraksGage",
+                    "name": "史特拉克手套",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SteraksGage.png"
                   }
                 ]
               }
             ]
           }
         ],
-        "augmentGuide": "準備姬亞娜與煞蜜拉的裝備。",
+        "augmentGuide": "",
         "augmentPriority": [
-          "裝備",
           "金幣",
+          "裝備",
           "戰鬥"
         ],
         "augments": [
           {
-            "key": "S19_ComponentQuestSword",
-            "name": "殺出血路",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/carvea-path.jpg",
+            "key": "S19_BranchingOut",
+            "name": "斜槓英雄",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/branching-out.jpg",
             "rarity": 1,
             "tierIndex": 0
           },
           {
-            "key": "S19_Swordsmith",
-            "name": "劍匠",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/silver.jpg",
+            "key": "S19_FutureFocused",
+            "name": "著眼未來",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/future-focused.jpg",
             "rarity": 1,
             "tierIndex": 0
           },
           {
-            "key": "S19_portableforge2.tft_set6",
-            "name": "攜帶型打鐵舖",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/portable-forge.jpg",
+            "key": "S19_SpeedyDoubleKill",
+            "name": "疾速雙殺",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/speedy-double-kill.jpg",
             "rarity": 2,
             "tierIndex": 1
           },
           {
-            "key": "S19_AllThatShimmers",
-            "name": "鱗光四射",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/all-that-shimmers.jpg",
+            "key": "S19_ForgeRod",
+            "name": "杖匠II",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/staffsmith-ii.jpg",
             "rarity": 2,
             "tierIndex": 1
           },
           {
-            "key": "S19_HighRolling",
-            "name": "豪賭一把",
+            "key": "S19_LearningFromExperience2",
+            "name": "耐心學習",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/learning-from-experience2.jpg",
+            "rarity": 2,
+            "tierIndex": 1
+          },
+          {
+            "key": "S19_MoneyHungryPlus",
+            "name": "貪財+",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/money-hungry-plus.jpg",
+            "rarity": 2,
+            "tierIndex": 1
+          },
+          {
+            "key": "S19_DeathbyaThousandCuts",
+            "name": "千刀萬剮",
             "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/gold.jpg",
             "rarity": 2,
             "tierIndex": 1
           },
           {
-            "key": "S19_DeadlierBlades",
-            "name": "更致命之刃",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/deadlier-blades.jpg",
+            "key": "S19_BirthdayPresent",
+            "name": "生日禮物",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/birthday-presents.jpg",
             "rarity": 3,
             "tierIndex": 2
           },
           {
-            "key": "S19_SwordOverflow",
-            "name": "刀劍湧流",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/sword-overflow.jpg",
+            "key": "S19_TacticiansKitchen",
+            "name": "棋手廚房",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/tacticians-kitchen.jpg",
             "rarity": 3,
             "tierIndex": 2
           },
           {
-            "key": "S19_BaronsLair",
-            "name": "巴龍巢穴",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/barons-lair.jpg",
-            "rarity": 3,
-            "tierIndex": 2
-          },
-          {
-            "key": "S19_BuriedTreasures3",
-            "name": "地底寶藏III",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/buried-treasures3.jpg",
+            "key": "S19_TraitTree",
+            "name": "特性神木",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-augment/the-trait-tree.jpg",
             "rarity": 3,
             "tierIndex": 2
           }
         ],
         "coreItems": [
           {
-            "key": "TFT_Item_UnstableConcoction",
-            "name": "正義手套",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJustice.png"
+            "key": "TFT_Item_GuinsoosRageblade",
+            "name": "鬼索的狂暴之刃",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GuinsoosRageblade.png"
           },
           {
-            "key": "TFT_Item_GuardianAngel",
-            "name": "夜色緣界",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_EdgeOfNight.png"
+            "key": "TFT_Item_JeweledGauntlet",
+            "name": "寶石手套",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_JeweledGauntlet.png"
           },
           {
-            "key": "TFT_Item_Deathblade",
-            "name": "死神之刃",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Deathblade.png"
+            "key": "TFT_Item_PowerGauntlet",
+            "name": "打手連枷",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_StrikersFlail.png"
           },
           {
-            "key": "TFT_Item_SpectralGauntlet",
-            "name": "均等法衣",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Evenshroud.png"
+            "key": "TFT_Item_Crownguard",
+            "name": "皇冠守衛",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Crownguard.png"
           },
           {
-            "key": "TFT_Item_RedBuff",
-            "name": "日炎斗篷",
-            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SunfireCape.png"
+            "key": "TFT_Item_Morellonomicon",
+            "name": "黑魔禁書",
+            "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Morellonomicon.png"
           }
         ],
         "itemRows": {
           "components": [
             {
               "type": "item",
-              "key": "TFT_Item_BFSword",
-              "name": "暴風之劍",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_BFSword.png"
+              "key": "TFT_Item_NeedlesslyLargeRod",
+              "name": "巨型魔棒",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_NeedlesslyLargeRod.png"
+            },
+            {
+              "type": "op",
+              "value": ">"
+            },
+            {
+              "type": "item",
+              "key": "TFT_Item_GiantsBelt",
+              "name": "巨人腰帶",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_GiantsBelt.png"
             },
             {
               "type": "op",
@@ -2902,62 +2919,34 @@
               "key": "TFT_Item_SparringGloves",
               "name": "格鬥手套",
               "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_SparringGloves.png"
-            },
-            {
-              "type": "op",
-              "value": ">"
-            },
-            {
-              "type": "item",
-              "key": "TFT_Item_RecurveBow",
-              "name": "反曲弓",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Component_RecurveBow.png"
             }
           ],
           "artifacts": [
             {
               "type": "item",
-              "key": "ornn-the-collector",
-              "name": "金幣蒐集者",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_GoldCollector.png"
-            },
-            {
-              "type": "op",
-              "value": ">"
-            },
-            {
-              "type": "item",
-              "key": "ornn-trinity-force",
-              "name": "無盡之力",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_InfinityForce.png"
-            },
-            {
-              "type": "op",
-              "value": ">"
-            },
-            {
-              "type": "item",
-              "key": "ornn-fishbones",
-              "name": "惡鯊火箭",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_Fishbones.png"
+              "key": "ornn-statikk-shiv",
+              "name": "史提克彈簧刀",
+              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Artifact_StatikkShiv.png"
             }
           ],
           "emblems": [],
-          "radiant": [
-            {
-              "type": "item",
-              "key": "radiant-handof-justice",
-              "name": "聖光正義手套",
-              "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_HandOfJusticeRadiant.png"
-            }
-          ]
+          "radiant": []
         },
         "unlockChampions": [
           {
-            "id": "DA_Evelynn19",
-            "name": "伊芙琳",
+            "id": "DA_Kayle19",
+            "name": "凱爾",
             "conditions": [
-              "3名不同的K/DA或叛徒英雄。"
+              "解鎖等級：7",
+              "4名不同的殺五社或迅捷先鋒英雄。"
+            ]
+          },
+          {
+            "id": "DA_Smeech19",
+            "name": "斯米奇",
+            "conditions": [
+              "解鎖等級：9",
+              "啟動9項以上非唯一特性。"
             ]
           }
         ]
@@ -9313,6 +9302,168 @@
                 "cost": 3,
                 "row": 1,
                 "col": 1,
+                "stars": 2,
+                "items": []
+              }
+            ]
+          },
+          {
+            "id": "gznl41nk",
+            "label": "全心享受強化裝置版本",
+            "traits": [
+              {
+                "name": "爵士樂",
+                "count": 3,
+                "style": 3,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/jazz.svg"
+              },
+              {
+                "name": "奧術大師",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/arcanist.svg"
+              },
+              {
+                "name": "要不要來首安可曲",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/encore.svg"
+              },
+              {
+                "name": "主唱",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/frontman.svg"
+              },
+              {
+                "name": "超流行",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/hyperpop.svg"
+              },
+              {
+                "name": "金曲製造機",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/hitmaker.svg"
+              },
+              {
+                "name": "迅捷先鋒",
+                "count": 2,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/swiftstriker.svg"
+              }
+            ],
+            "board": [
+              {
+                "id": "DA_Bard19",
+                "name": "巴德",
+                "cost": 3,
+                "row": 0,
+                "col": 0,
+                "stars": 3,
+                "carry": true,
+                "items": [
+                  {
+                    "id": "DA_JeweledGauntlet",
+                    "name": "寶石手套",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_JeweledGauntlet.png"
+                  },
+                  {
+                    "id": "DA_StrikersFlail",
+                    "name": "打手連枷",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_StrikersFlail.png"
+                  },
+                  {
+                    "id": "DA_SpearOfShojin",
+                    "name": "精進之矛",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpearOfShojin.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Galio19",
+                "name": "加里歐",
+                "cost": 3,
+                "row": 3,
+                "col": 3,
+                "stars": 3,
+                "items": [
+                  {
+                    "id": "DA_GargoyleStoneplate",
+                    "name": "石像鬼磐核",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_GargoyleStoneplate.png"
+                  },
+                  {
+                    "id": "DA_WarmogsArmor",
+                    "name": "好戰者鎧甲",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
+                  },
+                  {
+                    "id": "DA_SpiritVisage",
+                    "name": "振奮盔甲",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpiritVisage.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Lucian19",
+                "name": "路西恩",
+                "cost": 2,
+                "row": 0,
+                "col": 1,
+                "stars": 3,
+                "items": [
+                  {
+                    "id": "DA_SpearOfShojin",
+                    "name": "精進之矛",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_SpearOfShojin.png"
+                  },
+                  {
+                    "id": "DA_InfinityEdge",
+                    "name": "無盡之刃",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_InfinityEdge.png"
+                  },
+                  {
+                    "id": "DA_LastWhisper",
+                    "name": "最後耳語",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_LastWhisper.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Ezreal19",
+                "name": "伊澤瑞爾",
+                "cost": 2,
+                "row": 0,
+                "col": 2,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Tristana19",
+                "name": "崔絲塔娜",
+                "cost": 2,
+                "row": 0,
+                "col": 3,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Swain19",
+                "name": "斯溫",
+                "cost": 3,
+                "row": 2,
+                "col": 2,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Ziggs19",
+                "name": "希格斯",
+                "cost": 1,
+                "row": 0,
+                "col": 4,
                 "stars": 2,
                 "items": []
               }
@@ -20275,6 +20426,109 @@
                 "col": 3,
                 "stars": 2,
                 "items": []
+              }
+            ]
+          },
+          {
+            "id": "y8shvc3j",
+            "label": "6保鑣版本",
+            "traits": [
+              {
+                "name": "保鑣",
+                "count": 6,
+                "style": 4,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/bodyguard.svg"
+              },
+              {
+                "name": "心鋼之聲",
+                "count": 1,
+                "style": 1,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/heartsteel.svg"
+              },
+              {
+                "name": "超級巨星",
+                "count": 1,
+                "style": 6,
+                "imageUrl": "https://c-tft-api.op.gg/img/set/19/tft-trait/superstar.svg"
+              }
+            ],
+            "board": [
+              {
+                "id": "DA_Leona19",
+                "name": "雷歐娜",
+                "cost": 4,
+                "row": 3,
+                "col": 3,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Jax19",
+                "name": "賈克斯",
+                "cost": 2,
+                "row": 3,
+                "col": 4,
+                "stars": 3,
+                "items": []
+              },
+              {
+                "id": "DA_KSante19",
+                "name": "卡桑帝",
+                "cost": 3,
+                "row": 3,
+                "col": 2,
+                "stars": 2,
+                "items": []
+              },
+              {
+                "id": "DA_Kennen19",
+                "name": "凱能",
+                "cost": 1,
+                "row": 3,
+                "col": 1,
+                "stars": 3,
+                "items": []
+              },
+              {
+                "id": "DA_Nasus19",
+                "name": "納瑟斯",
+                "cost": 2,
+                "row": 3,
+                "col": 5,
+                "stars": 3,
+                "items": [
+                  {
+                    "id": "DA_WarmogsArmor",
+                    "name": "好戰者鎧甲",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_WarmogsArmor.png"
+                  }
+                ]
+              },
+              {
+                "id": "DA_Lillia19",
+                "name": "莉莉亞",
+                "cost": 1,
+                "row": 3,
+                "col": 6,
+                "stars": 3,
+                "carry": true,
+                "items": [
+                  {
+                    "id": "DA_Bloodthirster",
+                    "name": "嗜血者",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_Bloodthirster.png"
+                  },
+                  {
+                    "id": "DA_TitansResolve",
+                    "name": "泰坦的決意",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_TitansResolve.png"
+                  },
+                  {
+                    "id": "DA_ArchangelsStaff",
+                    "name": "大天使之杖",
+                    "imageUrl": "https://c-tft-api.op.gg/img/set/18/tft-item/DA_ArchangelsStaff.png"
+                  }
+                ]
               }
             ]
           }
